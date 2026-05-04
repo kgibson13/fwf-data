@@ -13,11 +13,11 @@
     "vendor": "Jacqueline Construction",
     "category": "construction",
     "tab_suffix": "Jacqueline",
-    "bills_count": 6,
-    "total_billed": 1372705.9,
+    "bills_count": 11,
+    "total_billed": 1446569.14,
     "total_paid": 1372705.9,
-    "outstanding": 0.0,
-    "latest_bill_date": "2026-04-24"
+    "outstanding": 73863.24,
+    "latest_bill_date": "2026-05-01"
   },
   {
     "vendor": "Hexatronic US Inc",
@@ -83,10 +83,10 @@
     "vendor": "NTXCOM, LLC",
     "category": "management",
     "tab_suffix": "NTXCOM",
-    "bills_count": 17,
-    "total_billed": 216454.53,
+    "bills_count": 18,
+    "total_billed": 232719.09,
     "total_paid": 199299.2,
-    "outstanding": 1943.09,
-    "latest_bill_date": "2026-04-29"
+    "outstanding": 18207.65,
+    "latest_bill_date": "2026-05-01"
   }
 ]
