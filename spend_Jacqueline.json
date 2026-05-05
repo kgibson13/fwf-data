@@ -1,5 +1,32 @@
 [
   {
+    "bill_id": "3098",
+    "date": "2026-05-01",
+    "doc_num": "Multiple",
+    "total_amt": 126904.8,
+    "balance": 126904.8,
+    "memo": null,
+    "date_paid": null,
+    "documents": [
+      {
+        "filename": "Combined Invoice 03-13 & 03-26 Sprocket.pdf",
+        "relative_path": "FWF/_unmatched/invoices/Combined Invoice 03-13 & 03-26 Sprocket.pdf"
+      },
+      {
+        "filename": "Combined Invoice 03-13 & 03-26 Sprocket revised.pdf",
+        "relative_path": "FWF/_unmatched/invoices/Combined Invoice 03-13 & 03-26 Sprocket revised.pdf"
+      },
+      {
+        "filename": "Combined Invoice 04-10 & 04-17-26 Sprocket.pdf",
+        "relative_path": "FWF/_unmatched/invoices/Combined Invoice 04-10 & 04-17-26 Sprocket.pdf"
+      },
+      {
+        "filename": "Combined Invoice 03-27 & 04-03-26 SprocketA.pdf",
+        "relative_path": "FWF/_unmatched/invoices/Combined Invoice 03-27 & 04-03-26 SprocketA.pdf"
+      }
+    ]
+  },
+  {
     "bill_id": "3089",
     "date": "2026-05-01",
     "doc_num": "UT26-02045-01",

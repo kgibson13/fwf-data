@@ -24,12 +24,12 @@
     "date_paid": "2026-04-24",
     "documents": [
       {
-        "filename": "Phase 4 UT25-03940 Invoice #2 3-9-2026.pdf",
-        "relative_path": "FWF/Sunrise_Telecom/invoices/Phase 4 UT25-03940 Invoice #2 3-9-2026.pdf"
-      },
-      {
         "filename": "Phase 4 UT25-03943 Invoice #2 3-9-2026.pdf",
         "relative_path": "FWF/Sunrise_Telecom/invoices/Phase 4 UT25-03943 Invoice #2 3-9-2026.pdf"
+      },
+      {
+        "filename": "Phase 4 UT25-03940 Invoice #2 3-9-2026.pdf",
+        "relative_path": "FWF/Sunrise_Telecom/invoices/Phase 4 UT25-03940 Invoice #2 3-9-2026.pdf"
       },
       {
         "filename": "Phase 3 UT25-06399 Invoice #2 3-9-2026.pdf",

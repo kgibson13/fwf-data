@@ -1,11 +1,11 @@
 [
   {
-    "run_at": "2026-05-05T20:52:59.620663+00:00",
+    "run_at": "2026-05-05T22:00:03.923785+00:00",
     "status": "WARNING",
     "sources_read": [
       "2026-05-04__Sprocket Tracker.xlsx",
       "2026-05-05__Sprocket Tracker - Jacqueline - 5_4_2026 2.xlsx"
     ],
-    "rows_written": 272
+    "rows_written": 273
   }
 ]

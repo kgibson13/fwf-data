@@ -60,40 +60,58 @@
         "relative_path": "FWF/Eagle_1/invoices/Invoice #22 - Sprocket - 03_30_2026 .pdf"
       },
       {
-        "doc_id": "E1R-010520",
-        "filename": "Invoice #12 - Sprocket - 03_06_2026 .pdf",
+        "doc_id": "E1R-010488",
+        "filename": "Invoice #21 - Sprocket - 03_30_2026 .pdf",
         "received_date": "2026-04-10",
-        "invoice_number": "12",
-        "invoice_date": "2026-03-06",
+        "invoice_number": "21",
+        "invoice_date": "2026-03-30",
         "invoice_amount": 1500.0,
-        "relative_path": "FWF/Eagle_1/invoices/Invoice #12 - Sprocket - 03_06_2026 .pdf"
+        "relative_path": "FWF/Eagle_1/invoices/Invoice #21 - Sprocket - 03_30_2026 .pdf"
       },
       {
-        "doc_id": "E1R-010505",
-        "filename": "Invoice #38 - Sprocket - 04_07_2026 .pdf",
+        "doc_id": "E1R-010487",
+        "filename": "Invoice #32 - Sprocket - 04_06_2026 .pdf",
         "received_date": "2026-04-10",
-        "invoice_number": "38",
-        "invoice_date": "2026-04-07",
+        "invoice_number": "32",
+        "invoice_date": "2026-04-06",
         "invoice_amount": 1500.0,
-        "relative_path": "FWF/Eagle_1/invoices/Invoice #38 - Sprocket - 04_07_2026 .pdf"
+        "relative_path": "FWF/Eagle_1/invoices/Invoice #32 - Sprocket - 04_06_2026 .pdf"
       },
       {
-        "doc_id": "E1R-010506",
-        "filename": "Invoice #39 - Sprocket - 04_07_2026 .pdf",
+        "doc_id": "E1R-010527",
+        "filename": "Invoice #19 - Sprocket - 03_27_2026 .pdf",
         "received_date": "2026-04-10",
-        "invoice_number": "39",
-        "invoice_date": "2026-04-07",
+        "invoice_number": "19",
+        "invoice_date": "2026-03-27",
         "invoice_amount": 1500.0,
-        "relative_path": "FWF/Eagle_1/invoices/Invoice #39 - Sprocket - 04_07_2026 .pdf"
+        "relative_path": "FWF/Eagle_1/invoices/Invoice #19 - Sprocket - 03_27_2026 .pdf"
       },
       {
-        "doc_id": "E1R-010507",
-        "filename": "Invoice #40 - Sprocket - 04_07_2026 .pdf",
+        "doc_id": "E1R-010526",
+        "filename": "Invoice #18 - Sprocket - 03_26_2026 .pdf",
         "received_date": "2026-04-10",
-        "invoice_number": "40",
-        "invoice_date": "2026-04-07",
+        "invoice_number": "18",
+        "invoice_date": "2026-03-26",
         "invoice_amount": 1500.0,
-        "relative_path": "FWF/Eagle_1/invoices/Invoice #40 - Sprocket - 04_07_2026 .pdf"
+        "relative_path": "FWF/Eagle_1/invoices/Invoice #18 - Sprocket - 03_26_2026 .pdf"
+      },
+      {
+        "doc_id": "E1R-010525",
+        "filename": "Invoice #17 - Sprocket - 03_26_2026 .pdf",
+        "received_date": "2026-04-10",
+        "invoice_number": "17",
+        "invoice_date": "2026-03-26",
+        "invoice_amount": 1500.0,
+        "relative_path": "FWF/Eagle_1/invoices/Invoice #17 - Sprocket - 03_26_2026 .pdf"
+      },
+      {
+        "doc_id": "E1R-010524",
+        "filename": "Invoice #16 - Sprocket - 03_26_2026 .pdf",
+        "received_date": "2026-04-10",
+        "invoice_number": "16",
+        "invoice_date": "2026-03-26",
+        "invoice_amount": 1500.0,
+        "relative_path": "FWF/Eagle_1/invoices/Invoice #16 - Sprocket - 03_26_2026 .pdf"
       },
       {
         "doc_id": "E1R-010523",
@@ -121,6 +139,15 @@
         "invoice_date": "2026-03-06",
         "invoice_amount": 1500.0,
         "relative_path": "FWF/Eagle_1/invoices/Invoice #13 - Sprocket - 03_06_2026 .pdf"
+      },
+      {
+        "doc_id": "E1R-010520",
+        "filename": "Invoice #12 - Sprocket - 03_06_2026 .pdf",
+        "received_date": "2026-04-10",
+        "invoice_number": "12",
+        "invoice_date": "2026-03-06",
+        "invoice_amount": 1500.0,
+        "relative_path": "FWF/Eagle_1/invoices/Invoice #12 - Sprocket - 03_06_2026 .pdf"
       },
       {
         "doc_id": "E1R-010519",
@@ -186,15 +213,6 @@
         "relative_path": "FWF/Eagle_1/invoices/Invoice #4 - Sprocket - 03_06_2026 .pdf"
       },
       {
-        "doc_id": "E1R-010508",
-        "filename": "Invoice #41 - Sprocket - 04_07_2026 .pdf",
-        "received_date": "2026-04-10",
-        "invoice_number": "41",
-        "invoice_date": "2026-04-07",
-        "invoice_amount": 1500.0,
-        "relative_path": "FWF/Eagle_1/invoices/Invoice #41 - Sprocket - 04_07_2026 .pdf"
-      },
-      {
         "doc_id": "E1R-010512",
         "filename": "Invoice #3 - Sprocket - 03_06_2026 .pdf",
         "received_date": "2026-04-10",
@@ -231,139 +249,40 @@
         "relative_path": "FWF/Eagle_1/invoices/Invoice #8 - Sprocket - 03_06_2026 .pdf"
       },
       {
-        "doc_id": "E1R-010494",
-        "filename": "Invoice #27 - Sprocket - 04_02_2026 .pdf",
+        "doc_id": "E1R-010508",
+        "filename": "Invoice #41 - Sprocket - 04_07_2026 .pdf",
         "received_date": "2026-04-10",
-        "invoice_number": "27",
-        "invoice_date": "2026-04-02",
-        "invoice_amount": 1500.0,
-        "relative_path": "FWF/Eagle_1/invoices/Invoice #27 - Sprocket - 04_02_2026 .pdf"
-      },
-      {
-        "doc_id": "E1R-010495",
-        "filename": "Invoice #28 - Sprocket - 04_02_2026 .pdf",
-        "received_date": "2026-04-10",
-        "invoice_number": "28",
-        "invoice_date": "2026-04-02",
-        "invoice_amount": 1500.0,
-        "relative_path": "FWF/Eagle_1/invoices/Invoice #28 - Sprocket - 04_02_2026 .pdf"
-      },
-      {
-        "doc_id": "E1R-010496",
-        "filename": "Invoice #29 - Sprocket - 04_06_2026 .pdf",
-        "received_date": "2026-04-10",
-        "invoice_number": "29",
-        "invoice_date": "2026-04-06",
-        "invoice_amount": 1500.0,
-        "relative_path": "FWF/Eagle_1/invoices/Invoice #29 - Sprocket - 04_06_2026 .pdf"
-      },
-      {
-        "doc_id": "E1R-010497",
-        "filename": "Invoice #30 - Sprocket - 04_06_2026 .pdf",
-        "received_date": "2026-04-10",
-        "invoice_number": "30",
-        "invoice_date": "2026-04-06",
-        "invoice_amount": 1500.0,
-        "relative_path": "FWF/Eagle_1/invoices/Invoice #30 - Sprocket - 04_06_2026 .pdf"
-      },
-      {
-        "doc_id": "E1R-010498",
-        "filename": "Invoice #31 - Sprocket - 04_06_2026 .pdf",
-        "received_date": "2026-04-10",
-        "invoice_number": "31",
-        "invoice_date": "2026-04-06",
-        "invoice_amount": 1500.0,
-        "relative_path": "FWF/Eagle_1/invoices/Invoice #31 - Sprocket - 04_06_2026 .pdf"
-      },
-      {
-        "doc_id": "E1R-010499",
-        "filename": "Invoice #42 - Sprocket - 04_07_2026 .pdf",
-        "received_date": "2026-04-10",
-        "invoice_number": "42",
+        "invoice_number": "41",
         "invoice_date": "2026-04-07",
         "invoice_amount": 1500.0,
-        "relative_path": "FWF/Eagle_1/invoices/Invoice #42 - Sprocket - 04_07_2026 .pdf"
+        "relative_path": "FWF/Eagle_1/invoices/Invoice #41 - Sprocket - 04_07_2026 .pdf"
       },
       {
-        "doc_id": "E1R-010500",
-        "filename": "Invoice #33 - Sprocket - 04_06_2026 .pdf",
+        "doc_id": "E1R-010507",
+        "filename": "Invoice #40 - Sprocket - 04_07_2026 .pdf",
         "received_date": "2026-04-10",
-        "invoice_number": "33",
-        "invoice_date": "2026-04-06",
+        "invoice_number": "40",
+        "invoice_date": "2026-04-07",
         "invoice_amount": 1500.0,
-        "relative_path": "FWF/Eagle_1/invoices/Invoice #33 - Sprocket - 04_06_2026 .pdf"
+        "relative_path": "FWF/Eagle_1/invoices/Invoice #40 - Sprocket - 04_07_2026 .pdf"
       },
       {
-        "doc_id": "E1R-010501",
-        "filename": "Invoice #34 - Sprocket - 04_06_2026 .pdf",
+        "doc_id": "E1R-010506",
+        "filename": "Invoice #39 - Sprocket - 04_07_2026 .pdf",
         "received_date": "2026-04-10",
-        "invoice_number": "34",
-        "invoice_date": "2026-04-06",
+        "invoice_number": "39",
+        "invoice_date": "2026-04-07",
         "invoice_amount": 1500.0,
-        "relative_path": "FWF/Eagle_1/invoices/Invoice #34 - Sprocket - 04_06_2026 .pdf"
+        "relative_path": "FWF/Eagle_1/invoices/Invoice #39 - Sprocket - 04_07_2026 .pdf"
       },
       {
-        "doc_id": "E1R-010488",
-        "filename": "Invoice #21 - Sprocket - 03_30_2026 .pdf",
+        "doc_id": "E1R-010505",
+        "filename": "Invoice #38 - Sprocket - 04_07_2026 .pdf",
         "received_date": "2026-04-10",
-        "invoice_number": "21",
-        "invoice_date": "2026-03-30",
+        "invoice_number": "38",
+        "invoice_date": "2026-04-07",
         "invoice_amount": 1500.0,
-        "relative_path": "FWF/Eagle_1/invoices/Invoice #21 - Sprocket - 03_30_2026 .pdf"
-      },
-      {
-        "doc_id": "E1R-010502",
-        "filename": "Invoice #35 - Sprocket - 04_06_2026 .pdf",
-        "received_date": "2026-04-10",
-        "invoice_number": "35",
-        "invoice_date": "2026-04-06",
-        "invoice_amount": 1500.0,
-        "relative_path": "FWF/Eagle_1/invoices/Invoice #35 - Sprocket - 04_06_2026 .pdf"
-      },
-      {
-        "doc_id": "E1R-010487",
-        "filename": "Invoice #32 - Sprocket - 04_06_2026 .pdf",
-        "received_date": "2026-04-10",
-        "invoice_number": "32",
-        "invoice_date": "2026-04-06",
-        "invoice_amount": 1500.0,
-        "relative_path": "FWF/Eagle_1/invoices/Invoice #32 - Sprocket - 04_06_2026 .pdf"
-      },
-      {
-        "doc_id": "E1R-010527",
-        "filename": "Invoice #19 - Sprocket - 03_27_2026 .pdf",
-        "received_date": "2026-04-10",
-        "invoice_number": "19",
-        "invoice_date": "2026-03-27",
-        "invoice_amount": 1500.0,
-        "relative_path": "FWF/Eagle_1/invoices/Invoice #19 - Sprocket - 03_27_2026 .pdf"
-      },
-      {
-        "doc_id": "E1R-010526",
-        "filename": "Invoice #18 - Sprocket - 03_26_2026 .pdf",
-        "received_date": "2026-04-10",
-        "invoice_number": "18",
-        "invoice_date": "2026-03-26",
-        "invoice_amount": 1500.0,
-        "relative_path": "FWF/Eagle_1/invoices/Invoice #18 - Sprocket - 03_26_2026 .pdf"
-      },
-      {
-        "doc_id": "E1R-010525",
-        "filename": "Invoice #17 - Sprocket - 03_26_2026 .pdf",
-        "received_date": "2026-04-10",
-        "invoice_number": "17",
-        "invoice_date": "2026-03-26",
-        "invoice_amount": 1500.0,
-        "relative_path": "FWF/Eagle_1/invoices/Invoice #17 - Sprocket - 03_26_2026 .pdf"
-      },
-      {
-        "doc_id": "E1R-010503",
-        "filename": "Invoice #36 - Sprocket - 04_06_2026 .pdf",
-        "received_date": "2026-04-10",
-        "invoice_number": "36",
-        "invoice_date": "2026-04-06",
-        "invoice_amount": 1500.0,
-        "relative_path": "FWF/Eagle_1/invoices/Invoice #36 - Sprocket - 04_06_2026 .pdf"
+        "relative_path": "FWF/Eagle_1/invoices/Invoice #38 - Sprocket - 04_07_2026 .pdf"
       },
       {
         "doc_id": "E1R-010504",
@@ -375,13 +294,94 @@
         "relative_path": "FWF/Eagle_1/invoices/Invoice #37 - Sprocket - 04_06_2026 .pdf"
       },
       {
-        "doc_id": "E1R-010524",
-        "filename": "Invoice #16 - Sprocket - 03_26_2026 .pdf",
+        "doc_id": "E1R-010503",
+        "filename": "Invoice #36 - Sprocket - 04_06_2026 .pdf",
         "received_date": "2026-04-10",
-        "invoice_number": "16",
-        "invoice_date": "2026-03-26",
+        "invoice_number": "36",
+        "invoice_date": "2026-04-06",
         "invoice_amount": 1500.0,
-        "relative_path": "FWF/Eagle_1/invoices/Invoice #16 - Sprocket - 03_26_2026 .pdf"
+        "relative_path": "FWF/Eagle_1/invoices/Invoice #36 - Sprocket - 04_06_2026 .pdf"
+      },
+      {
+        "doc_id": "E1R-010502",
+        "filename": "Invoice #35 - Sprocket - 04_06_2026 .pdf",
+        "received_date": "2026-04-10",
+        "invoice_number": "35",
+        "invoice_date": "2026-04-06",
+        "invoice_amount": 1500.0,
+        "relative_path": "FWF/Eagle_1/invoices/Invoice #35 - Sprocket - 04_06_2026 .pdf"
+      },
+      {
+        "doc_id": "E1R-010501",
+        "filename": "Invoice #34 - Sprocket - 04_06_2026 .pdf",
+        "received_date": "2026-04-10",
+        "invoice_number": "34",
+        "invoice_date": "2026-04-06",
+        "invoice_amount": 1500.0,
+        "relative_path": "FWF/Eagle_1/invoices/Invoice #34 - Sprocket - 04_06_2026 .pdf"
+      },
+      {
+        "doc_id": "E1R-010500",
+        "filename": "Invoice #33 - Sprocket - 04_06_2026 .pdf",
+        "received_date": "2026-04-10",
+        "invoice_number": "33",
+        "invoice_date": "2026-04-06",
+        "invoice_amount": 1500.0,
+        "relative_path": "FWF/Eagle_1/invoices/Invoice #33 - Sprocket - 04_06_2026 .pdf"
+      },
+      {
+        "doc_id": "E1R-010499",
+        "filename": "Invoice #42 - Sprocket - 04_07_2026 .pdf",
+        "received_date": "2026-04-10",
+        "invoice_number": "42",
+        "invoice_date": "2026-04-07",
+        "invoice_amount": 1500.0,
+        "relative_path": "FWF/Eagle_1/invoices/Invoice #42 - Sprocket - 04_07_2026 .pdf"
+      },
+      {
+        "doc_id": "E1R-010498",
+        "filename": "Invoice #31 - Sprocket - 04_06_2026 .pdf",
+        "received_date": "2026-04-10",
+        "invoice_number": "31",
+        "invoice_date": "2026-04-06",
+        "invoice_amount": 1500.0,
+        "relative_path": "FWF/Eagle_1/invoices/Invoice #31 - Sprocket - 04_06_2026 .pdf"
+      },
+      {
+        "doc_id": "E1R-010497",
+        "filename": "Invoice #30 - Sprocket - 04_06_2026 .pdf",
+        "received_date": "2026-04-10",
+        "invoice_number": "30",
+        "invoice_date": "2026-04-06",
+        "invoice_amount": 1500.0,
+        "relative_path": "FWF/Eagle_1/invoices/Invoice #30 - Sprocket - 04_06_2026 .pdf"
+      },
+      {
+        "doc_id": "E1R-010496",
+        "filename": "Invoice #29 - Sprocket - 04_06_2026 .pdf",
+        "received_date": "2026-04-10",
+        "invoice_number": "29",
+        "invoice_date": "2026-04-06",
+        "invoice_amount": 1500.0,
+        "relative_path": "FWF/Eagle_1/invoices/Invoice #29 - Sprocket - 04_06_2026 .pdf"
+      },
+      {
+        "doc_id": "E1R-010495",
+        "filename": "Invoice #28 - Sprocket - 04_02_2026 .pdf",
+        "received_date": "2026-04-10",
+        "invoice_number": "28",
+        "invoice_date": "2026-04-02",
+        "invoice_amount": 1500.0,
+        "relative_path": "FWF/Eagle_1/invoices/Invoice #28 - Sprocket - 04_02_2026 .pdf"
+      },
+      {
+        "doc_id": "E1R-010494",
+        "filename": "Invoice #27 - Sprocket - 04_02_2026 .pdf",
+        "received_date": "2026-04-10",
+        "invoice_number": "27",
+        "invoice_date": "2026-04-02",
+        "invoice_amount": 1500.0,
+        "relative_path": "FWF/Eagle_1/invoices/Invoice #27 - Sprocket - 04_02_2026 .pdf"
       }
     ]
   },
@@ -391,6 +391,15 @@
     "total_amount": 55899.420000000006,
     "unextracted_count": 0,
     "invoices": [
+      {
+        "doc_id": "UNK-007585",
+        "filename": "SO Invoice INV 032377.pdf",
+        "received_date": "2026-04-30",
+        "invoice_number": "032377",
+        "invoice_date": null,
+        "invoice_amount": 2544.57,
+        "relative_path": "FWF/Galloway/invoices/SO Invoice INV 032377.pdf"
+      },
       {
         "doc_id": "UNK-007589",
         "filename": "SO Invoice INV 031972.pdf",
@@ -408,15 +417,6 @@
         "invoice_date": null,
         "invoice_amount": 2548.54,
         "relative_path": "FWF/Galloway/invoices/SO Invoice INV 032231.pdf"
-      },
-      {
-        "doc_id": "UNK-007585",
-        "filename": "SO Invoice INV 032377.pdf",
-        "received_date": "2026-04-30",
-        "invoice_number": "032377",
-        "invoice_date": null,
-        "invoice_amount": 2544.57,
-        "relative_path": "FWF/Galloway/invoices/SO Invoice INV 032377.pdf"
       },
       {
         "doc_id": "GAL-010528",
@@ -724,15 +724,6 @@
         "relative_path": "FWF/Hexatronic/invoices/Sales invoice - INV003714 - Sprocket Networks.pdf"
       },
       {
-        "doc_id": "HEX-010670",
-        "filename": "Sales invoice - INV003706 - Sprocket Networks.pdf",
-        "received_date": "2025-05-30",
-        "invoice_number": "003706",
-        "invoice_date": "2025-05-30",
-        "invoice_amount": 76119.0,
-        "relative_path": "FWF/Hexatronic/invoices/Sales invoice - INV003706 - Sprocket Networks.pdf"
-      },
-      {
         "doc_id": "HEX-010671",
         "filename": "SalesPackingSlip_PS004265_2025-05-30.PDF",
         "received_date": "2025-05-30",
@@ -740,6 +731,15 @@
         "invoice_date": null,
         "invoice_amount": 302507.0,
         "relative_path": "FWF/Hexatronic/invoices/SalesPackingSlip_PS004265_2025-05-30.PDF"
+      },
+      {
+        "doc_id": "HEX-010670",
+        "filename": "Sales invoice - INV003706 - Sprocket Networks.pdf",
+        "received_date": "2025-05-30",
+        "invoice_number": "003706",
+        "invoice_date": "2025-05-30",
+        "invoice_amount": 76119.0,
+        "relative_path": "FWF/Hexatronic/invoices/Sales invoice - INV003706 - Sprocket Networks.pdf"
       },
       {
         "doc_id": "HEX-010672",
@@ -755,7 +755,7 @@
   {
     "vendor_slug": "Jacqueline_Construction",
     "invoice_count": 19,
-    "total_amount": 723929.3599999999,
+    "total_amount": 723929.36,
     "unextracted_count": 1,
     "invoices": [
       {
@@ -768,13 +768,13 @@
         "relative_path": "FWF/Jacqueline_Construction/invoices/Combined Invoice 05-01-26 Sprocket.pdf"
       },
       {
-        "doc_id": "JAC-008170",
-        "filename": "Invoice# UT26-01007-03 Police Mounted Vegasa.pdf",
+        "doc_id": "JAC-008163",
+        "filename": "Invoice# UT26-02048-01 P10-CP02-BACKBONE 5333 LEA CREST.pdf",
         "received_date": "2026-05-01",
-        "invoice_number": "UT26-01007-03",
+        "invoice_number": "UT26-02048-01",
         "invoice_date": "2026-05-01",
-        "invoice_amount": 8276.4,
-        "relative_path": "FWF/Jacqueline_Construction/invoices/Invoice# UT26-01007-03 Police Mounted Vegasa.pdf"
+        "invoice_amount": 9728.4,
+        "relative_path": "FWF/Jacqueline_Construction/invoices/Invoice# UT26-02048-01 P10-CP02-BACKBONE 5333 LEA CREST.pdf"
       },
       {
         "doc_id": "JAC-008177",
@@ -795,6 +795,15 @@
         "relative_path": "FWF/Jacqueline_Construction/invoices/Invoice# UT26-02080-02 P06-CP01 Worth Heights CC.pdf"
       },
       {
+        "doc_id": "JAC-008170",
+        "filename": "Invoice# UT26-01007-03 Police Mounted Vegasa.pdf",
+        "received_date": "2026-05-01",
+        "invoice_number": "UT26-01007-03",
+        "invoice_date": "2026-05-01",
+        "invoice_amount": 8276.4,
+        "relative_path": "FWF/Jacqueline_Construction/invoices/Invoice# UT26-01007-03 Police Mounted Vegasa.pdf"
+      },
+      {
         "doc_id": "JAC-008167",
         "filename": "Invoice# UT26-02074-03 P06-CP01-Backbone.pdf",
         "received_date": "2026-05-01",
@@ -802,15 +811,6 @@
         "invoice_date": "2026-05-01",
         "invoice_amount": 38434.44,
         "relative_path": "FWF/Jacqueline_Construction/invoices/Invoice# UT26-02074-03 P06-CP01-Backbone.pdf"
-      },
-      {
-        "doc_id": "JAC-008163",
-        "filename": "Invoice# UT26-02048-01 P10-CP02-BACKBONE 5333 LEA CREST.pdf",
-        "received_date": "2026-05-01",
-        "invoice_number": "UT26-02048-01",
-        "invoice_date": "2026-05-01",
-        "invoice_amount": 9728.4,
-        "relative_path": "FWF/Jacqueline_Construction/invoices/Invoice# UT26-02048-01 P10-CP02-BACKBONE 5333 LEA CREST.pdf"
       },
       {
         "doc_id": "UNK-000009",
@@ -822,13 +822,22 @@
         "relative_path": "FWF/_unmatched/invoices/Combined Invoice 04-24-26 Sprocket.pdf"
       },
       {
-        "doc_id": "UNK-000010",
-        "filename": "Invoice# UT26-02074-02 P06-CP01-Backbone.pdf",
+        "doc_id": "UNK-000022",
+        "filename": "Invoice# UT26-02080-01 P06-CP01 Worth Heights CC.pdf",
         "received_date": "2026-04-24",
-        "invoice_number": "UT26-02074-02",
+        "invoice_number": "UT26-02080-01",
         "invoice_date": "2026-04-24",
-        "invoice_amount": 55989.12,
-        "relative_path": "FWF/_unmatched/invoices/Invoice# UT26-02074-02 P06-CP01-Backbone.pdf"
+        "invoice_amount": 12037.08,
+        "relative_path": "FWF/_unmatched/invoices/Invoice# UT26-02080-01 P06-CP01 Worth Heights CC.pdf"
+      },
+      {
+        "doc_id": "UNK-000013",
+        "filename": "Invoice# UT26-01028-03 Marshall Lake Surfside.pdf",
+        "received_date": "2026-04-24",
+        "invoice_number": "UT26-01028-03",
+        "invoice_date": "2026-04-24",
+        "invoice_amount": 885.72,
+        "relative_path": "FWF/_unmatched/invoices/Invoice# UT26-01028-03 Marshall Lake Surfside.pdf"
       },
       {
         "doc_id": "UNK-000019",
@@ -840,15 +849,6 @@
         "relative_path": "FWF/_unmatched/invoices/Invoice# UT26-01007-02 Police Mounted Vegas.pdf"
       },
       {
-        "doc_id": "UNK-000022",
-        "filename": "Invoice# UT26-02080-01 P06-CP01 Worth Heights CC.pdf",
-        "received_date": "2026-04-24",
-        "invoice_number": "UT26-02080-01",
-        "invoice_date": "2026-04-24",
-        "invoice_amount": 12037.08,
-        "relative_path": "FWF/_unmatched/invoices/Invoice# UT26-02080-01 P06-CP01 Worth Heights CC.pdf"
-      },
-      {
         "doc_id": "UNK-000016",
         "filename": "Invoice# UT26-01035-04 8901 Jacksboro.pdf",
         "received_date": "2026-04-24",
@@ -858,13 +858,13 @@
         "relative_path": "FWF/_unmatched/invoices/Invoice# UT26-01035-04 8901 Jacksboro.pdf"
       },
       {
-        "doc_id": "UNK-000013",
-        "filename": "Invoice# UT26-01028-03 Marshall Lake Surfside.pdf",
+        "doc_id": "UNK-000010",
+        "filename": "Invoice# UT26-02074-02 P06-CP01-Backbone.pdf",
         "received_date": "2026-04-24",
-        "invoice_number": "UT26-01028-03",
+        "invoice_number": "UT26-02074-02",
         "invoice_date": "2026-04-24",
-        "invoice_amount": 885.72,
-        "relative_path": "FWF/_unmatched/invoices/Invoice# UT26-01028-03 Marshall Lake Surfside.pdf"
+        "invoice_amount": 55989.12,
+        "relative_path": "FWF/_unmatched/invoices/Invoice# UT26-02074-02 P06-CP01-Backbone.pdf"
       },
       {
         "doc_id": "UNK-000043",
@@ -934,7 +934,7 @@
   {
     "vendor_slug": "LIT_Services",
     "invoice_count": 5,
-    "total_amount": 273460.32,
+    "total_amount": 273460.31999999995,
     "unextracted_count": 0,
     "invoices": [
       {
@@ -945,15 +945,6 @@
         "invoice_date": null,
         "invoice_amount": 47430.9,
         "relative_path": "FWF/LIT_Services/invoices/2026.541.pdf"
-      },
-      {
-        "doc_id": "LIT-000093",
-        "filename": "2026.540.pdf",
-        "received_date": "2026-04-06",
-        "invoice_number": "2026",
-        "invoice_date": null,
-        "invoice_amount": 52449.65,
-        "relative_path": "FWF/LIT_Services/invoices/2026.540.pdf"
       },
       {
         "doc_id": "LIT-000096",
@@ -972,6 +963,15 @@
         "invoice_date": null,
         "invoice_amount": 77061.6,
         "relative_path": "FWF/LIT_Services/invoices/2026.538.pdf"
+      },
+      {
+        "doc_id": "LIT-000093",
+        "filename": "2026.540.pdf",
+        "received_date": "2026-04-06",
+        "invoice_number": "2026",
+        "invoice_date": null,
+        "invoice_amount": 52449.65,
+        "relative_path": "FWF/LIT_Services/invoices/2026.540.pdf"
       },
       {
         "doc_id": "LIT-010637",
