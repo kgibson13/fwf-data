@@ -6,7 +6,13 @@
     "total_amt": 51906.8,
     "balance": 0.0,
     "memo": "P09 - CFW",
-    "date_paid": "2026-02-27"
+    "date_paid": "2026-02-27",
+    "documents": [
+      {
+        "filename": "P09 - CFW - Invoice -2026.176.pdf",
+        "relative_path": "FWF/LIT_Services/invoices/P09 - CFW - Invoice -2026.176.pdf"
+      }
+    ]
   },
   {
     "bill_id": "2677",
@@ -15,7 +21,13 @@
     "total_amt": 40886.45,
     "balance": 0.0,
     "memo": null,
-    "date_paid": "2026-02-27"
+    "date_paid": "2026-02-27",
+    "documents": [
+      {
+        "filename": "P05 - CFW - Invoice - 2026.177.pdf",
+        "relative_path": "FWF/LIT_Services/invoices/P05 - CFW - Invoice - 2026.177.pdf"
+      }
+    ]
   },
   {
     "bill_id": "2676",
@@ -24,7 +36,8 @@
     "total_amt": 12775.4,
     "balance": 0.0,
     "memo": null,
-    "date_paid": "2026-02-20"
+    "date_paid": "2026-02-20",
+    "documents": []
   },
   {
     "bill_id": "2675",
@@ -33,7 +46,8 @@
     "total_amt": 4890.6,
     "balance": 0.0,
     "memo": null,
-    "date_paid": "2026-02-20"
+    "date_paid": "2026-02-20",
+    "documents": []
   },
   {
     "bill_id": "2681",
@@ -42,7 +56,8 @@
     "total_amt": 5118.85,
     "balance": 0.0,
     "memo": null,
-    "date_paid": "2026-02-20"
+    "date_paid": "2026-02-20",
+    "documents": []
   },
   {
     "bill_id": "2680",
@@ -51,7 +66,8 @@
     "total_amt": 8800.55,
     "balance": 0.0,
     "memo": null,
-    "date_paid": "2026-02-20"
+    "date_paid": "2026-02-20",
+    "documents": []
   },
   {
     "bill_id": "2679",
@@ -60,7 +76,8 @@
     "total_amt": 15302.65,
     "balance": 0.0,
     "memo": null,
-    "date_paid": "2026-02-20"
+    "date_paid": "2026-02-20",
+    "documents": []
   },
   {
     "bill_id": "2678",
@@ -69,7 +86,8 @@
     "total_amt": 19484.85,
     "balance": 0.0,
     "memo": null,
-    "date_paid": "2026-02-20"
+    "date_paid": "2026-02-20",
+    "documents": []
   },
   {
     "bill_id": "2037",
@@ -78,7 +96,8 @@
     "total_amt": 17719.35,
     "balance": 0.0,
     "memo": "Sprocket_FWF - Engineering & Permitting - Phase 3",
-    "date_paid": "2025-08-06"
+    "date_paid": "2025-08-06",
+    "documents": []
   },
   {
     "bill_id": "1631",
@@ -87,7 +106,8 @@
     "total_amt": 30230.75,
     "balance": 0.0,
     "memo": "Sprocket_FWF - Engineering & Permitting - Phase 2",
-    "date_paid": "2025-03-19"
+    "date_paid": "2025-03-19",
+    "documents": []
   },
   {
     "bill_id": "1632",
@@ -96,7 +116,8 @@
     "total_amt": 35640.0,
     "balance": 0.0,
     "memo": "Sprocket_FWF - Engineering & Permitting - Phase 2",
-    "date_paid": "2025-03-20"
+    "date_paid": "2025-03-20",
+    "documents": []
   },
   {
     "bill_id": "1427",
@@ -105,7 +126,8 @@
     "total_amt": 7153.3,
     "balance": 0.0,
     "memo": "Engineering Fees - Phase 1",
-    "date_paid": "2025-01-10"
+    "date_paid": "2025-01-10",
+    "documents": []
   },
   {
     "bill_id": "1231",
@@ -114,6 +136,7 @@
     "total_amt": 31607.95,
     "balance": 0.0,
     "memo": "Construction - Engineering Fees - Phase 1",
-    "date_paid": "2024-10-10"
+    "date_paid": "2024-10-10",
+    "documents": []
   }
 ]

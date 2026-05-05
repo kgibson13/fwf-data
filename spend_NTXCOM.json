@@ -6,7 +6,8 @@
     "total_amt": 16264.56,
     "balance": 16264.56,
     "memo": null,
-    "date_paid": null
+    "date_paid": null,
+    "documents": []
   },
   {
     "bill_id": "3032",
@@ -15,7 +16,13 @@
     "total_amt": 16264.56,
     "balance": 0.0,
     "memo": null,
-    "date_paid": "2026-04-29"
+    "date_paid": "2026-04-29",
+    "documents": [
+      {
+        "filename": "Invoice_1139_from_NTXCOM.pdf",
+        "relative_path": "FWF/NTXCOM/invoices/Invoice_1139_from_NTXCOM.pdf"
+      }
+    ]
   },
   {
     "bill_id": "3040",
@@ -24,7 +31,13 @@
     "total_amt": 1943.09,
     "balance": 1943.09,
     "memo": null,
-    "date_paid": null
+    "date_paid": null,
+    "documents": [
+      {
+        "filename": "Invoice_1133_from_NTXCOM.pdf",
+        "relative_path": "FWF/NTXCOM/invoices/Invoice_1133_from_NTXCOM.pdf"
+      }
+    ]
   },
   {
     "bill_id": "2822",
@@ -33,7 +46,8 @@
     "total_amt": 16264.56,
     "balance": 0.0,
     "memo": "New payment request from NTXCOM - invoice 1132",
-    "date_paid": "2026-04-01"
+    "date_paid": "2026-04-01",
+    "documents": []
   },
   {
     "bill_id": "2761",
@@ -42,7 +56,13 @@
     "total_amt": 16264.56,
     "balance": 0.0,
     "memo": null,
-    "date_paid": "2026-03-25"
+    "date_paid": "2026-03-25",
+    "documents": [
+      {
+        "filename": "Invoice_1131_from_NTXCOM.pdf",
+        "relative_path": "FWF/NTXCOM/invoices/Invoice_1131_from_NTXCOM.pdf"
+      }
+    ]
   },
   {
     "bill_id": "2760",
@@ -51,7 +71,13 @@
     "total_amt": 16264.56,
     "balance": 0.0,
     "memo": null,
-    "date_paid": "2026-03-15"
+    "date_paid": "2026-03-15",
+    "documents": [
+      {
+        "filename": "Invoice_1127_from_NTXCOM.pdf",
+        "relative_path": "FWF/NTXCOM/invoices/Invoice_1127_from_NTXCOM.pdf"
+      }
+    ]
   },
   {
     "bill_id": "2671",
@@ -60,7 +86,13 @@
     "total_amt": 8254.06,
     "balance": 0.0,
     "memo": null,
-    "date_paid": "2026-01-23"
+    "date_paid": "2026-01-23",
+    "documents": [
+      {
+        "filename": "Invoice_1122_from_NTXCOM.pdf",
+        "relative_path": "FWF/NTXCOM/invoices/Invoice_1122_from_NTXCOM.pdf"
+      }
+    ]
   },
   {
     "bill_id": "2646",
@@ -69,7 +101,13 @@
     "total_amt": 10194.44,
     "balance": 0.0,
     "memo": "Fort Worth Fiber Project - Duct Installation Supervision\n1/1/26-1/15/26",
-    "date_paid": "2026-01-22"
+    "date_paid": "2026-01-22",
+    "documents": [
+      {
+        "filename": "Invoice_1119_from_NTXCOM.pdf",
+        "relative_path": "FWF/NTXCOM/invoices/Invoice_1119_from_NTXCOM.pdf"
+      }
+    ]
   },
   {
     "bill_id": "2563",
@@ -78,7 +116,13 @@
     "total_amt": 7983.44,
     "balance": 0.0,
     "memo": "Fort Worth Fiber Project - Duct Installation Supervision\n12/1/52025 - 12/31/2025",
-    "date_paid": "2026-01-09"
+    "date_paid": "2026-01-09",
+    "documents": [
+      {
+        "filename": "Invoice_1116_from_NTXCOM.pdf",
+        "relative_path": "FWF/NTXCOM/invoices/Invoice_1116_from_NTXCOM.pdf"
+      }
+    ]
   },
   {
     "bill_id": "2562",
@@ -87,7 +131,8 @@
     "total_amt": 8254.06,
     "balance": 0.0,
     "memo": "Fort Worth Fiber Project - Duct Installation Supervision\n12/1/2025 - 12/15/2025",
-    "date_paid": "2026-01-09"
+    "date_paid": "2026-01-09",
+    "documents": []
   },
   {
     "bill_id": "2370",
@@ -96,7 +141,13 @@
     "total_amt": 7983.44,
     "balance": 0.0,
     "memo": "Fort Worth Fiber Project - Duct Installation Supervision\n11/16/2025 - 11/30/2025",
-    "date_paid": "2025-12-03"
+    "date_paid": "2025-12-03",
+    "documents": [
+      {
+        "filename": "Invoice_1114_from_NTXCOM.pdf",
+        "relative_path": "FWF/NTXCOM/invoices/Invoice_1114_from_NTXCOM.pdf"
+      }
+    ]
   },
   {
     "bill_id": "2369",
@@ -105,7 +156,13 @@
     "total_amt": 8118.75,
     "balance": 0.0,
     "memo": "Fort Worth Fiber Project - Duct Installation Supervision\n11/1/2025 - 11/15/2025",
-    "date_paid": "2025-12-03"
+    "date_paid": "2025-12-03",
+    "documents": [
+      {
+        "filename": "Invoice_1113_from_NTXCOM.pdf",
+        "relative_path": "FWF/NTXCOM/invoices/Invoice_1113_from_NTXCOM.pdf"
+      }
+    ]
   },
   {
     "bill_id": "2314",
@@ -114,7 +171,8 @@
     "total_amt": 7983.44,
     "balance": 0.0,
     "memo": "Fort Worth Fiber Project - Duct Installation Supervision\n10/16/2025 - 10/31/2025",
-    "date_paid": "2025-11-14"
+    "date_paid": "2025-11-14",
+    "documents": []
   },
   {
     "bill_id": "2313",
@@ -123,7 +181,8 @@
     "total_amt": 8524.69,
     "balance": 0.0,
     "memo": "Fort Worth Fiber Project - Fiber Backbone Phase 1\n10/1/2025 - 10/15/2025",
-    "date_paid": "2025-11-12"
+    "date_paid": "2025-11-12",
+    "documents": []
   },
   {
     "bill_id": "2252",
@@ -132,7 +191,8 @@
     "total_amt": 15425.63,
     "balance": 0.0,
     "memo": null,
-    "date_paid": "2025-10-14"
+    "date_paid": "2025-10-14",
+    "documents": []
   },
   {
     "bill_id": "2217",
@@ -141,7 +201,8 @@
     "total_amt": 17861.25,
     "balance": 0.0,
     "memo": null,
-    "date_paid": "2025-09-30"
+    "date_paid": "2025-09-30",
+    "documents": []
   },
   {
     "bill_id": "2165",
@@ -150,7 +211,8 @@
     "total_amt": 31550.0,
     "balance": 0.0,
     "memo": "Fwd: New payment request from NTXCOM - invoice 1104",
-    "date_paid": "2025-09-12"
+    "date_paid": "2025-09-12",
+    "documents": []
   },
   {
     "bill_id": "2075",
@@ -159,6 +221,7 @@
     "total_amt": 17320.0,
     "balance": 0.0,
     "memo": "Construction - NTXCOM Project Management & Inspection Labor - July 2025",
-    "date_paid": "2025-08-15"
+    "date_paid": "2025-08-15",
+    "documents": []
   }
 ]

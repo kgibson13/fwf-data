@@ -6,7 +6,13 @@
     "total_amt": 2760.38,
     "balance": 2760.38,
     "memo": "14 Reels - 70K Ft Shipped to Jacqueline 4/23/26\n1 Reel - 5K Ft Shipped to Sunrise 4/27/26",
-    "date_paid": null
+    "date_paid": null,
+    "documents": [
+      {
+        "filename": "Sales Invoice - INV005499 - Sprocket Networks.PDF",
+        "relative_path": "FWF/Hexatronic/invoices/Sales Invoice - INV005499 - Sprocket Networks.PDF"
+      }
+    ]
   },
   {
     "bill_id": "2936",
@@ -15,7 +21,13 @@
     "total_amt": 18575.7,
     "balance": 18575.7,
     "memo": "Q226 \n48 Reels Received JAC 3/30/26 - 4/16/26\n30 Reels Received Sunrise 4/7/26 - 4-27\nPacking Slips attached.",
-    "date_paid": null
+    "date_paid": null,
+    "documents": [
+      {
+        "filename": "Sales Invoice - INV005500 - Sprocket Networks.PDF",
+        "relative_path": "FWF/Hexatronic/invoices/Sales Invoice - INV005500 - Sprocket Networks.PDF"
+      }
+    ]
   },
   {
     "bill_id": "2935",
@@ -24,7 +36,13 @@
     "total_amt": 35527.65,
     "balance": 35527.65,
     "memo": "Q226 \n48 Reels Received JAC 3/30/26 - 4/16/26\n30 Reels Received Sunrise 4/7/26 - 4-27",
-    "date_paid": null
+    "date_paid": null,
+    "documents": [
+      {
+        "filename": "Sales Invoice - INV005527 - Sprocket Networks.PDF",
+        "relative_path": "FWF/Hexatronic/invoices/Sales Invoice - INV005527 - Sprocket Networks.PDF"
+      }
+    ]
   },
   {
     "bill_id": "2926",
@@ -33,7 +51,13 @@
     "total_amt": 36263.75,
     "balance": 36263.75,
     "memo": "14 Reels - 70K Ft Shipped to Jacqueline 4/23/26\n1 Reel - 5K Ft Shipped to Sunrise 4/23/26\n\ninvoice and packing ship attached",
-    "date_paid": null
+    "date_paid": null,
+    "documents": [
+      {
+        "filename": "Sales Invoice - INV005491 - Sprocket Networks.PDF",
+        "relative_path": "FWF/Hexatronic/invoices/Sales Invoice - INV005491 - Sprocket Networks.PDF"
+      }
+    ]
   },
   {
     "bill_id": "3049",
@@ -42,7 +66,13 @@
     "total_amt": 35516.83,
     "balance": 35516.83,
     "memo": "Item number",
-    "date_paid": null
+    "date_paid": null,
+    "documents": [
+      {
+        "filename": "Sales Invoice - INV005385 - Sprocket Networks.PDF",
+        "relative_path": "FWF/Hexatronic/invoices/Sales Invoice - INV005385 - Sprocket Networks.PDF"
+      }
+    ]
   },
   {
     "bill_id": "2923",
@@ -51,7 +81,13 @@
     "total_amt": 35516.83,
     "balance": 35516.83,
     "memo": "12 Reels Received JAC 4/16/26\nPacking Slip and invoice attached",
-    "date_paid": null
+    "date_paid": null,
+    "documents": [
+      {
+        "filename": "Sales Invoice - INV005327 - Sprocket Networks.PDF",
+        "relative_path": "FWF/Hexatronic/invoices/Sales Invoice - INV005327 - Sprocket Networks.PDF"
+      }
+    ]
   },
   {
     "bill_id": "2901",
@@ -60,7 +96,13 @@
     "total_amt": 35419.4,
     "balance": 35419.4,
     "memo": "12 Reels Received JAC 4/8/26 - The invoice has Sunrise as ship to but was actually JAC",
-    "date_paid": null
+    "date_paid": null,
+    "documents": [
+      {
+        "filename": "Sales Invoice - INV005327 - Sprocket Networks.PDF",
+        "relative_path": "FWF/Hexatronic/invoices/Sales Invoice - INV005327 - Sprocket Networks.PDF"
+      }
+    ]
   },
   {
     "bill_id": "2900",
@@ -69,7 +111,13 @@
     "total_amt": 35419.4,
     "balance": 35419.4,
     "memo": "12 Reels Received JAC 3/30/26\n12 Reels Received JAC 3/30/26\n12 Reels Received Sunrise 4/7/26\n12 Reels Received Sunrise 4/8/26\nPacking Slips attached.",
-    "date_paid": null
+    "date_paid": null,
+    "documents": [
+      {
+        "filename": "Sales Invoice - INV005311 - Sprocket Networks.PDF",
+        "relative_path": "FWF/Hexatronic/invoices/Sales Invoice - INV005311 - Sprocket Networks.PDF"
+      }
+    ]
   },
   {
     "bill_id": "2812",
@@ -78,7 +126,13 @@
     "total_amt": 35419.4,
     "balance": 0.0,
     "memo": "12 Reels Received JAC 3/30/26",
-    "date_paid": "2026-05-01"
+    "date_paid": "2026-05-01",
+    "documents": [
+      {
+        "filename": "Sales Invoice - INV005263 - Sprocket Networks.PDF",
+        "relative_path": "FWF/Hexatronic/invoices/Sales Invoice - INV005263 - Sprocket Networks.PDF"
+      }
+    ]
   },
   {
     "bill_id": "2813",
@@ -87,7 +141,13 @@
     "total_amt": 35419.4,
     "balance": 0.0,
     "memo": "12 Reels Received JAC 3/30/26",
-    "date_paid": "2026-04-30"
+    "date_paid": "2026-04-30",
+    "documents": [
+      {
+        "filename": "Sales Invoice - INV005239 - Sprocket Networks.PDF",
+        "relative_path": "FWF/Hexatronic/invoices/Sales Invoice - INV005239 - Sprocket Networks.PDF"
+      }
+    ]
   },
   {
     "bill_id": "2705",
@@ -96,7 +156,13 @@
     "total_amt": 5932.1,
     "balance": 0.0,
     "memo": "20K Ft  ship date 1/9/26 \n12K of wrong product shipped 12K Ft of 7 Way delivered 1/9.26 \n48K Shipped 1/16/26\n8K Shipped 1/19/26\n32K Shipped 1/23/26\n48K Shipped 2/20/26\n48K Shipped 2/24/26\n64K Shipped ",
-    "date_paid": "2026-04-27"
+    "date_paid": "2026-04-27",
+    "documents": [
+      {
+        "filename": "INV005039_Sprocket.pdf",
+        "relative_path": "FWF/Hexatronic/invoices/INV005039_Sprocket.pdf"
+      }
+    ]
   },
   {
     "bill_id": "2704",
@@ -105,7 +171,13 @@
     "total_amt": 20264.0,
     "balance": 0.0,
     "memo": "10K Shipped 1/19/26\n20K Shipped 2/20/26\n45K Shipped 3/9/26",
-    "date_paid": "2026-04-28"
+    "date_paid": "2026-04-28",
+    "documents": [
+      {
+        "filename": "INV005038_Sprocket.pdf",
+        "relative_path": "FWF/Hexatronic/invoices/INV005038_Sprocket.pdf"
+      }
+    ]
   },
   {
     "bill_id": "2701",
@@ -114,7 +186,13 @@
     "total_amt": 937.45,
     "balance": 0.0,
     "memo": "200 MPB30405 Shipped 3/4/26",
-    "date_paid": "2026-04-27"
+    "date_paid": "2026-04-27",
+    "documents": [
+      {
+        "filename": "Sales Invoice - INV005008 - Sprocket Networks.PDF",
+        "relative_path": "FWF/Hexatronic/invoices/Sales Invoice - INV005008 - Sprocket Networks.PDF"
+      }
+    ]
   },
   {
     "bill_id": "2690",
@@ -123,7 +201,13 @@
     "total_amt": 5737.25,
     "balance": 0.0,
     "memo": "10K Shipped 1/19/26\n10K Shipped 2/20/26\n10K Shipped 2/26/26",
-    "date_paid": "2026-04-20"
+    "date_paid": "2026-04-20",
+    "documents": [
+      {
+        "filename": "Sales Invoice - INV004942 - Sprocket Networks.PDF",
+        "relative_path": "FWF/Hexatronic/invoices/Sales Invoice - INV004942 - Sprocket Networks.PDF"
+      }
+    ]
   },
   {
     "bill_id": "2689",
@@ -132,7 +216,13 @@
     "total_amt": 44339.2,
     "balance": 0.0,
     "memo": "7 Way Duct \n12 Reels 48K Feet Delivered 2/26\n4 Reels 16K Feet Delivered 2/27",
-    "date_paid": "2026-04-20"
+    "date_paid": "2026-04-20",
+    "documents": [
+      {
+        "filename": "Sales Invoice - INV004971 - Sprocket Networks.PDF",
+        "relative_path": "FWF/Hexatronic/invoices/Sales Invoice - INV004971 - Sprocket Networks.PDF"
+      }
+    ]
   },
   {
     "bill_id": "2688",
@@ -141,7 +231,13 @@
     "total_amt": 34878.15,
     "balance": 0.0,
     "memo": "12 Reels - 48K 7 Way",
-    "date_paid": "2026-04-20"
+    "date_paid": "2026-04-20",
+    "documents": [
+      {
+        "filename": "Sales Invoice - INV004941 - Sprocket Networks.PDF",
+        "relative_path": "FWF/Hexatronic/invoices/Sales Invoice - INV004941 - Sprocket Networks.PDF"
+      }
+    ]
   },
   {
     "bill_id": "2687",
@@ -150,7 +246,8 @@
     "total_amt": 4113.5,
     "balance": 0.0,
     "memo": null,
-    "date_paid": "2026-04-10"
+    "date_paid": "2026-04-10",
+    "documents": []
   },
   {
     "bill_id": "2686",
@@ -159,7 +256,8 @@
     "total_amt": 21108.75,
     "balance": 0.0,
     "memo": null,
-    "date_paid": "2026-04-06"
+    "date_paid": "2026-04-06",
+    "documents": []
   },
   {
     "bill_id": "2685",
@@ -168,7 +266,8 @@
     "total_amt": 34878.15,
     "balance": 0.0,
     "memo": null,
-    "date_paid": "2026-04-01"
+    "date_paid": "2026-04-01",
+    "documents": []
   },
   {
     "bill_id": "2668",
@@ -177,7 +276,13 @@
     "total_amt": 14586.85,
     "balance": 0.0,
     "memo": null,
-    "date_paid": "2026-03-30"
+    "date_paid": "2026-03-30",
+    "documents": [
+      {
+        "filename": "Sales Invoice - INV004822 - Sprocket Networks.PDF",
+        "relative_path": "FWF/Hexatronic/invoices/Sales Invoice - INV004822 - Sprocket Networks.PDF"
+      }
+    ]
   },
   {
     "bill_id": "2665",
@@ -186,7 +291,13 @@
     "total_amt": 429.64,
     "balance": 0.0,
     "memo": null,
-    "date_paid": "2026-03-23"
+    "date_paid": "2026-03-23",
+    "documents": [
+      {
+        "filename": "Sales Invoice - INV004816 - Sprocket Networks.PDF",
+        "relative_path": "FWF/Hexatronic/invoices/Sales Invoice - INV004816 - Sprocket Networks.PDF"
+      }
+    ]
   },
   {
     "bill_id": "2653",
@@ -195,7 +306,13 @@
     "total_amt": 23923.25,
     "balance": 0.0,
     "memo": "32K Ft  ship date 1/9/26 \n12K of wrong product shipped 12K Ft of 7 Way delivered 1/9.26 \n48K Shipped 1/16/26\n8K Shipped 1/19/26\n32K Shipped 1/23/26\n12K of HEX 7-way with Tracer wire HEX-MPB30250UV was",
-    "date_paid": "2026-03-10"
+    "date_paid": "2026-03-10",
+    "documents": [
+      {
+        "filename": "Sales Invoice - INV004696 - Sprocket Networks.PDF",
+        "relative_path": "FWF/Hexatronic/invoices/Sales Invoice - INV004696 - Sprocket Networks.PDF"
+      }
+    ]
   },
   {
     "bill_id": "2617",
@@ -204,7 +321,13 @@
     "total_amt": 5574.88,
     "balance": 0.0,
     "memo": "Line 1 Ship Date - 1/20/26\nLine 2 Ship Date - 2/20/26\n10K Shipped 1/19/26\nRemaining Line items shipped 12/15/25",
-    "date_paid": "2026-03-03"
+    "date_paid": "2026-03-03",
+    "documents": [
+      {
+        "filename": "Sales Invoice - INV004681 - Sprocket Networks.PDF",
+        "relative_path": "FWF/Hexatronic/invoices/Sales Invoice - INV004681 - Sprocket Networks.PDF"
+      }
+    ]
   },
   {
     "bill_id": "2616",
@@ -213,7 +336,13 @@
     "total_amt": 7003.78,
     "balance": 0.0,
     "memo": "32K Ft  ship date 1/9/26 \n12K of wrong product shipped 12K Ft of 7 Way delivered 1/9.26 \n48K Shipped 1/16/26\n8K Shipped 1/19/26\n12K of HEX 7-way with Tracer wire HEX-MPB30250UV was incorrect product o",
-    "date_paid": "2026-03-03"
+    "date_paid": "2026-03-03",
+    "documents": [
+      {
+        "filename": "Sales Invoice - INV004682 - Sprocket Networks.PDF",
+        "relative_path": "FWF/Hexatronic/invoices/Sales Invoice - INV004682 - Sprocket Networks.PDF"
+      }
+    ]
   },
   {
     "bill_id": "2615",
@@ -222,7 +351,13 @@
     "total_amt": 1438.64,
     "balance": 0.0,
     "memo": "32K Ft  ship date 1/9/26 \n12K of wrong product shipped 12K Ft of 7 Way delivered 1/9.26 48K Shipped 1/16/26\n12K of HEX 7-way with Tracer wire HEX-MPB30250UV was incorrect product of 7-way without trac",
-    "date_paid": "2026-03-05"
+    "date_paid": "2026-03-05",
+    "documents": [
+      {
+        "filename": "Sales Invoice - INV004673 - Sprocket Networks.PDF",
+        "relative_path": "FWF/Hexatronic/invoices/Sales Invoice - INV004673 - Sprocket Networks.PDF"
+      }
+    ]
   },
   {
     "bill_id": "2614",
@@ -231,7 +366,13 @@
     "total_amt": 35148.78,
     "balance": 0.0,
     "memo": "32K Ft  ship date 1/9/26 \n12K of wrong product shipped 12K Ft of 7 Way delivered 1/9.26 48K Shipped 1/16/26\n12K of HEX 7-way with Tracer wire HEX-MPB30250UV was incorrect product of 7-way without trac",
-    "date_paid": "2026-03-05"
+    "date_paid": "2026-03-05",
+    "documents": [
+      {
+        "filename": "Sales Invoice - INV004679 - Sprocket Networks.PDF",
+        "relative_path": "FWF/Hexatronic/invoices/Sales Invoice - INV004679 - Sprocket Networks.PDF"
+      }
+    ]
   },
   {
     "bill_id": "2559",
@@ -240,7 +381,13 @@
     "total_amt": 11236.35,
     "balance": 0.0,
     "memo": "12K Ft of 7 Way delivered 1/9.26 12K of HEX 7-way with Tracer wire HEX-MPB30250UV was incorrect product of 7-way without tracer wire. Hex part number MPB302507B was actually sent. photo of wrong produ",
-    "date_paid": "2026-03-05"
+    "date_paid": "2026-03-05",
+    "documents": [
+      {
+        "filename": "Sales Invoice - INV004639 - Sprocket Networks.PDF",
+        "relative_path": "FWF/Hexatronic/invoices/Sales Invoice - INV004639 - Sprocket Networks.PDF"
+      }
+    ]
   },
   {
     "bill_id": "2560",
@@ -249,7 +396,13 @@
     "total_amt": 17211.75,
     "balance": 0.0,
     "memo": "20K Ft 7 way conduit delivered 1-9-26",
-    "date_paid": "2026-03-02"
+    "date_paid": "2026-03-02",
+    "documents": [
+      {
+        "filename": "Sales Invoice - INV004642 - Sprocket Networks.PDF",
+        "relative_path": "FWF/Hexatronic/invoices/Sales Invoice - INV004642 - Sprocket Networks.PDF"
+      }
+    ]
   },
   {
     "bill_id": "2495",
@@ -258,7 +411,13 @@
     "total_amt": 6359.69,
     "balance": 0.0,
     "memo": "Line 1 Ship Date - 12/17/25\nLine 2 Ship Date - 12/17/25\nLine 3 Ship Date - 1/28/26\nRemaining Lines ship date - 12/17/25",
-    "date_paid": "2026-02-03"
+    "date_paid": "2026-02-03",
+    "documents": [
+      {
+        "filename": "Sales Invoice - INV004610 - Sprocket Networks.PDF",
+        "relative_path": "FWF/Hexatronic/invoices/Sales Invoice - INV004610 - Sprocket Networks.PDF"
+      }
+    ]
   },
   {
     "bill_id": "2494",
@@ -267,7 +426,13 @@
     "total_amt": 14083.33,
     "balance": 0.0,
     "memo": "Line 1 Ship Date - 12/17/25\nLine 2 Ship Date - 12/17/25\nLine 3 Ship Date - 1/28/26\nRemaining Lines ship date - 12/17/25",
-    "date_paid": "2026-02-03"
+    "date_paid": "2026-02-03",
+    "documents": [
+      {
+        "filename": "Sales Invoice - INV004611 - Sprocket Networks.PDF",
+        "relative_path": "FWF/Hexatronic/invoices/Sales Invoice - INV004611 - Sprocket Networks.PDF"
+      }
+    ]
   },
   {
     "bill_id": "2493",
@@ -276,7 +441,13 @@
     "total_amt": 4006.7,
     "balance": 0.0,
     "memo": "Line 1 Ship Date - 12/17/25\nLine 2 Ship Date - 12/17/25\nLine 3 Ship Date - 1/28/26\nRemaining Lines ship date - 12/17/25",
-    "date_paid": "2026-02-03"
+    "date_paid": "2026-02-03",
+    "documents": [
+      {
+        "filename": "Sales Invoice - INV004605 - Sprocket Networks.PDF",
+        "relative_path": "FWF/Hexatronic/invoices/Sales Invoice - INV004605 - Sprocket Networks.PDF"
+      }
+    ]
   },
   {
     "bill_id": "2489",
@@ -285,7 +456,13 @@
     "total_amt": 19878.65,
     "balance": 0.0,
     "memo": "88K Ft estimated ship date 1/20/26\n200K Ft estimated ship date 2/27/27",
-    "date_paid": "2026-02-03"
+    "date_paid": "2026-02-03",
+    "documents": [
+      {
+        "filename": "Sales Invoice - INV004595 - Sprocket Networks.pdf",
+        "relative_path": "FWF/Hexatronic/invoices/Sales Invoice - INV004595 - Sprocket Networks.pdf"
+      }
+    ]
   },
   {
     "bill_id": "2504",
@@ -294,7 +471,13 @@
     "total_amt": 1008.59,
     "balance": 0.0,
     "memo": "PO 1022\nLine 1 Ship Date - 1/20/26\nLine 2 Ship Date - 2/20/26\nRemaining Line items shipped 12/15/25",
-    "date_paid": "2026-02-02"
+    "date_paid": "2026-02-02",
+    "documents": [
+      {
+        "filename": "Sales Invoice - INV004584 - Sprocket Networks.pdf",
+        "relative_path": "FWF/Hexatronic/invoices/Sales Invoice - INV004584 - Sprocket Networks.pdf"
+      }
+    ]
   },
   {
     "bill_id": "2358",
@@ -303,7 +486,8 @@
     "total_amt": 2472.43,
     "balance": 0.0,
     "memo": "Order number: SO003343\nCustomer Requisition: 1018\nShipped 11/19/25\nTracking number: UPS 1Z551A3X0344688241",
-    "date_paid": "2026-01-12"
+    "date_paid": "2026-01-12",
+    "documents": []
   },
   {
     "bill_id": "2281",
@@ -312,7 +496,8 @@
     "total_amt": 128638.89,
     "balance": 0.0,
     "memo": "Delivered 10/31/25 to Sunrise yard. Invoice and Packing Slip attached.",
-    "date_paid": "2025-12-15"
+    "date_paid": "2025-12-15",
+    "documents": []
   },
   {
     "bill_id": "2254",
@@ -321,7 +506,8 @@
     "total_amt": 980.53,
     "balance": 0.0,
     "memo": "70 shipped / received of  OSP-HEX-MPB30608/18A",
-    "date_paid": "2025-12-15"
+    "date_paid": "2025-12-15",
+    "documents": []
   },
   {
     "bill_id": "2219",
@@ -330,7 +516,8 @@
     "total_amt": 22272.44,
     "balance": 0.0,
     "memo": "Fwd: Hexatronic US Invoice",
-    "date_paid": "2025-10-06"
+    "date_paid": "2025-10-06",
+    "documents": []
   },
   {
     "bill_id": "2119",
@@ -339,7 +526,8 @@
     "total_amt": 1443.47,
     "balance": 0.0,
     "memo": null,
-    "date_paid": "2025-10-06"
+    "date_paid": "2025-10-06",
+    "documents": []
   },
   {
     "bill_id": "2218",
@@ -348,7 +536,8 @@
     "total_amt": 0.0,
     "balance": 0.0,
     "memo": "Fwd: Hexatronic US Invoice\nThis invoice seemed to be a duplicate of same invoice number INV004122 already in payables, and inflated to $120,413.47 vs is owed of it of $1,443.37, so zeroing it out for ",
-    "date_paid": null
+    "date_paid": null,
+    "documents": []
   },
   {
     "bill_id": "2095",
@@ -357,7 +546,8 @@
     "total_amt": 30586.04,
     "balance": 0.0,
     "memo": null,
-    "date_paid": "2025-10-06"
+    "date_paid": "2025-10-06",
+    "documents": []
   },
   {
     "bill_id": "2076",
@@ -366,7 +556,8 @@
     "total_amt": 59.29,
     "balance": 0.0,
     "memo": "PO1009 - (11) MBP30405",
-    "date_paid": "2025-09-12"
+    "date_paid": "2025-09-12",
+    "documents": []
   },
   {
     "bill_id": "2074",
@@ -375,7 +566,8 @@
     "total_amt": 3981.64,
     "balance": 0.0,
     "memo": "parcial  shipment of items on PO 1009",
-    "date_paid": "2025-09-12"
+    "date_paid": "2025-09-12",
+    "documents": []
   },
   {
     "bill_id": "1902",
@@ -384,7 +576,8 @@
     "total_amt": 186.73,
     "balance": 0.0,
     "memo": "Materials - Hexatronic End Caps",
-    "date_paid": "2025-08-15"
+    "date_paid": "2025-08-15",
+    "documents": []
   },
   {
     "bill_id": "1891",
@@ -393,7 +586,8 @@
     "total_amt": 59573.75,
     "balance": 0.0,
     "memo": "Materials - Hexatronic 432F x 2 Reels",
-    "date_paid": "2025-08-15"
+    "date_paid": "2025-08-15",
+    "documents": []
   },
   {
     "bill_id": "1846",
@@ -402,7 +596,8 @@
     "total_amt": 1818.6,
     "balance": 0.0,
     "memo": "Materials - Hexatronic Shipping & Taxes",
-    "date_paid": "2025-07-28"
+    "date_paid": "2025-07-28",
+    "documents": []
   },
   {
     "bill_id": "1845",
@@ -411,7 +606,8 @@
     "total_amt": 24940.8,
     "balance": 0.0,
     "memo": "Materials - Hexatronic 7-Way Conduit",
-    "date_paid": "2025-07-28"
+    "date_paid": "2025-07-28",
+    "documents": []
   },
   {
     "bill_id": "1844",
@@ -420,6 +616,7 @@
     "total_amt": 2877.95,
     "balance": 0.0,
     "memo": "Materials - Hexatronic Conduit Accessories",
-    "date_paid": "2025-07-28"
+    "date_paid": "2025-07-28",
+    "documents": []
   }
 ]

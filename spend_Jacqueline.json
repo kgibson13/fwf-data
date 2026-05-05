@@ -6,7 +6,8 @@
     "total_amt": 8712.0,
     "balance": 8712.0,
     "memo": null,
-    "date_paid": null
+    "date_paid": null,
+    "documents": []
   },
   {
     "bill_id": "3088",
@@ -15,7 +16,8 @@
     "total_amt": 8712.0,
     "balance": 8712.0,
     "memo": null,
-    "date_paid": null
+    "date_paid": null,
+    "documents": []
   },
   {
     "bill_id": "3085",
@@ -24,7 +26,8 @@
     "total_amt": 9728.4,
     "balance": 9728.4,
     "memo": null,
-    "date_paid": null
+    "date_paid": null,
+    "documents": []
   },
   {
     "bill_id": "3086",
@@ -33,7 +36,8 @@
     "total_amt": 38434.44,
     "balance": 38434.44,
     "memo": null,
-    "date_paid": null
+    "date_paid": null,
+    "documents": []
   },
   {
     "bill_id": "3087",
@@ -42,7 +46,8 @@
     "total_amt": 8276.4,
     "balance": 8276.4,
     "memo": null,
-    "date_paid": null
+    "date_paid": null,
+    "documents": []
   },
   {
     "bill_id": "3057",
@@ -51,7 +56,25 @@
     "total_amt": 143094.6,
     "balance": 0.0,
     "memo": null,
-    "date_paid": "2026-05-01"
+    "date_paid": "2026-05-01",
+    "documents": [
+      {
+        "filename": "Combined Invoice 03-13 & 03-26 Sprocket.pdf",
+        "relative_path": "FWF/_unmatched/invoices/Combined Invoice 03-13 & 03-26 Sprocket.pdf"
+      },
+      {
+        "filename": "Combined Invoice 03-13 & 03-26 Sprocket revised.pdf",
+        "relative_path": "FWF/_unmatched/invoices/Combined Invoice 03-13 & 03-26 Sprocket revised.pdf"
+      },
+      {
+        "filename": "Combined Invoice 04-10 & 04-17-26 Sprocket.pdf",
+        "relative_path": "FWF/_unmatched/invoices/Combined Invoice 04-10 & 04-17-26 Sprocket.pdf"
+      },
+      {
+        "filename": "Combined Invoice 03-27 & 04-03-26 SprocketA.pdf",
+        "relative_path": "FWF/_unmatched/invoices/Combined Invoice 03-27 & 04-03-26 SprocketA.pdf"
+      }
+    ]
   },
   {
     "bill_id": "2930",
@@ -60,7 +83,25 @@
     "total_amt": 320190.08,
     "balance": 0.0,
     "memo": null,
-    "date_paid": "2026-04-17"
+    "date_paid": "2026-04-17",
+    "documents": [
+      {
+        "filename": "Combined Invoice 03-13 & 03-26 Sprocket.pdf",
+        "relative_path": "FWF/_unmatched/invoices/Combined Invoice 03-13 & 03-26 Sprocket.pdf"
+      },
+      {
+        "filename": "Combined Invoice 03-13 & 03-26 Sprocket revised.pdf",
+        "relative_path": "FWF/_unmatched/invoices/Combined Invoice 03-13 & 03-26 Sprocket revised.pdf"
+      },
+      {
+        "filename": "Combined Invoice 04-10 & 04-17-26 Sprocket.pdf",
+        "relative_path": "FWF/_unmatched/invoices/Combined Invoice 04-10 & 04-17-26 Sprocket.pdf"
+      },
+      {
+        "filename": "Combined Invoice 03-27 & 04-03-26 SprocketA.pdf",
+        "relative_path": "FWF/_unmatched/invoices/Combined Invoice 03-27 & 04-03-26 SprocketA.pdf"
+      }
+    ]
   },
   {
     "bill_id": "2921",
@@ -69,7 +110,25 @@
     "total_amt": 549335.92,
     "balance": 0.0,
     "memo": null,
-    "date_paid": "2026-04-15"
+    "date_paid": "2026-04-15",
+    "documents": [
+      {
+        "filename": "Combined Invoice 03-13 & 03-26 Sprocket.pdf",
+        "relative_path": "FWF/_unmatched/invoices/Combined Invoice 03-13 & 03-26 Sprocket.pdf"
+      },
+      {
+        "filename": "Combined Invoice 03-13 & 03-26 Sprocket revised.pdf",
+        "relative_path": "FWF/_unmatched/invoices/Combined Invoice 03-13 & 03-26 Sprocket revised.pdf"
+      },
+      {
+        "filename": "Combined Invoice 04-10 & 04-17-26 Sprocket.pdf",
+        "relative_path": "FWF/_unmatched/invoices/Combined Invoice 04-10 & 04-17-26 Sprocket.pdf"
+      },
+      {
+        "filename": "Combined Invoice 03-27 & 04-03-26 SprocketA.pdf",
+        "relative_path": "FWF/_unmatched/invoices/Combined Invoice 03-27 & 04-03-26 SprocketA.pdf"
+      }
+    ]
   },
   {
     "bill_id": "2819",
@@ -78,7 +137,25 @@
     "total_amt": 321890.8,
     "balance": 0.0,
     "memo": null,
-    "date_paid": "2026-04-01"
+    "date_paid": "2026-04-01",
+    "documents": [
+      {
+        "filename": "Combined Invoice 03-13 & 03-26 Sprocket.pdf",
+        "relative_path": "FWF/_unmatched/invoices/Combined Invoice 03-13 & 03-26 Sprocket.pdf"
+      },
+      {
+        "filename": "Combined Invoice 03-13 & 03-26 Sprocket revised.pdf",
+        "relative_path": "FWF/_unmatched/invoices/Combined Invoice 03-13 & 03-26 Sprocket revised.pdf"
+      },
+      {
+        "filename": "Combined Invoice 04-10 & 04-17-26 Sprocket.pdf",
+        "relative_path": "FWF/_unmatched/invoices/Combined Invoice 04-10 & 04-17-26 Sprocket.pdf"
+      },
+      {
+        "filename": "Combined Invoice 03-27 & 04-03-26 SprocketA.pdf",
+        "relative_path": "FWF/_unmatched/invoices/Combined Invoice 03-27 & 04-03-26 SprocketA.pdf"
+      }
+    ]
   },
   {
     "bill_id": "2316",
@@ -87,7 +164,8 @@
     "total_amt": 35639.5,
     "balance": 0.0,
     "memo": "FW: FWF CBD Proofing, Rodding and Butterflies",
-    "date_paid": "2025-11-07"
+    "date_paid": "2025-11-07",
+    "documents": []
   },
   {
     "bill_id": "2317",
@@ -96,6 +174,7 @@
     "total_amt": 2555.0,
     "balance": 0.0,
     "memo": "2220 Canton St (215 Henry St) - Splicing",
-    "date_paid": "2025-11-07"
+    "date_paid": "2025-11-07",
+    "documents": []
   }
 ]

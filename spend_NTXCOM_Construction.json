@@ -6,7 +6,8 @@
     "total_amt": 104340.0,
     "balance": 0.0,
     "memo": "Construction - NTXCOM / FIBERTEX - Phase 1",
-    "date_paid": "2025-03-28"
+    "date_paid": "2025-03-28",
+    "documents": []
   },
   {
     "bill_id": "1666",
@@ -15,6 +16,7 @@
     "total_amt": 18366.68,
     "balance": 0.0,
     "memo": "Pay invoice 1079 from NTXCOM with a few clicks",
-    "date_paid": "2025-03-22"
+    "date_paid": "2025-03-22",
+    "documents": []
   }
 ]

@@ -6,7 +6,13 @@
     "total_amt": 1500.0,
     "balance": 1500.0,
     "memo": null,
-    "date_paid": null
+    "date_paid": null,
+    "documents": [
+      {
+        "filename": "Invoice #47 - Sprocket - 04_28_2026 .pdf",
+        "relative_path": "FWF/Eagle_1/invoices/Invoice #47 - Sprocket - 04_28_2026 .pdf"
+      }
+    ]
   },
   {
     "bill_id": "3036",
@@ -15,7 +21,13 @@
     "total_amt": 1500.0,
     "balance": 1500.0,
     "memo": null,
-    "date_paid": null
+    "date_paid": null,
+    "documents": [
+      {
+        "filename": "Invoice #46 - Sprocket - 04_28_2026 .pdf",
+        "relative_path": "FWF/Eagle_1/invoices/Invoice #46 - Sprocket - 04_28_2026 .pdf"
+      }
+    ]
   },
   {
     "bill_id": "3035",
@@ -24,7 +36,13 @@
     "total_amt": 1500.0,
     "balance": 1500.0,
     "memo": null,
-    "date_paid": null
+    "date_paid": null,
+    "documents": [
+      {
+        "filename": "Invoice #45 - Sprocket - 04_27_2026 .pdf",
+        "relative_path": "FWF/Eagle_1/invoices/Invoice #45 - Sprocket - 04_27_2026 .pdf"
+      }
+    ]
   },
   {
     "bill_id": "3034",
@@ -33,7 +51,13 @@
     "total_amt": 1500.0,
     "balance": 1500.0,
     "memo": null,
-    "date_paid": null
+    "date_paid": null,
+    "documents": [
+      {
+        "filename": "Invoice #44 - Sprocket - 04_27_2026 .pdf",
+        "relative_path": "FWF/Eagle_1/invoices/Invoice #44 - Sprocket - 04_27_2026 .pdf"
+      }
+    ]
   },
   {
     "bill_id": "3033",
@@ -42,6 +66,12 @@
     "total_amt": 1500.0,
     "balance": 1500.0,
     "memo": null,
-    "date_paid": null
+    "date_paid": null,
+    "documents": [
+      {
+        "filename": "Invoice #43 - Sprocket - 04_27_2026 .pdf",
+        "relative_path": "FWF/Eagle_1/invoices/Invoice #43 - Sprocket - 04_27_2026 .pdf"
+      }
+    ]
   }
 ]

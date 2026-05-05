@@ -6,7 +6,8 @@
     "total_amt": 33387.57,
     "balance": 33387.57,
     "memo": "60 EA delivered 3/30/26 to Jacqueline",
-    "date_paid": null
+    "date_paid": null,
+    "documents": []
   },
   {
     "bill_id": "3062",
@@ -15,7 +16,8 @@
     "total_amt": 33439.74,
     "balance": 33439.74,
     "memo": "60 EA to Sunrise 4/27/26",
-    "date_paid": null
+    "date_paid": null,
+    "documents": []
   },
   {
     "bill_id": "3061",
@@ -24,7 +26,8 @@
     "total_amt": 33387.57,
     "balance": 33387.57,
     "memo": "60 EA delivered 4/6/26 to GAC 4/24/26",
-    "date_paid": null
+    "date_paid": null,
+    "documents": []
   },
   {
     "bill_id": "2902",
@@ -33,7 +36,8 @@
     "total_amt": 33387.57,
     "balance": 0.0,
     "memo": "60 EA delivered 4/6/26 to Sunrise",
-    "date_paid": "2026-04-30"
+    "date_paid": "2026-04-30",
+    "documents": []
   },
   {
     "bill_id": "2811",
@@ -42,7 +46,8 @@
     "total_amt": 33439.74,
     "balance": 0.0,
     "memo": "60 EA delivered 2/7/2026 to Sunrise\n60 EA delivered 2/11/2026 to Sunrise\n60 EA delivered 2/12/2026 to Jacquline\n60 EA delivered 3/30/27 to Jacqueline",
-    "date_paid": "2026-04-22"
+    "date_paid": "2026-04-22",
+    "documents": []
   },
   {
     "bill_id": "2805",
@@ -51,7 +56,8 @@
     "total_amt": 33441.69,
     "balance": 0.0,
     "memo": "60 EA Delivered 3/20/26 to Jacqueline",
-    "date_paid": "2026-04-06"
+    "date_paid": "2026-04-06",
+    "documents": []
   },
   {
     "bill_id": "2803",
@@ -60,7 +66,8 @@
     "total_amt": 33387.57,
     "balance": 0.0,
     "memo": "60 EA delivered 2/7/2026 to Sunrise\n60 EA delivered 3/11/2026 to Sunrise\n60 EA delivered 3/12/2026 to Jacquline",
-    "date_paid": "2026-03-25"
+    "date_paid": "2026-03-25",
+    "documents": []
   },
   {
     "bill_id": "2667",
@@ -69,7 +76,8 @@
     "total_amt": 1347.73,
     "balance": 0.0,
     "memo": "Initial 2026 Delivery of  60 EA Delivered 2/6/2026",
-    "date_paid": "2026-03-02"
+    "date_paid": "2026-03-02",
+    "documents": []
   },
   {
     "bill_id": "2666",
@@ -78,7 +86,8 @@
     "total_amt": 32039.84,
     "balance": 0.0,
     "memo": "Initial 2026 Delivery of  60 EA delivered 2/6/2026",
-    "date_paid": "2026-03-02"
+    "date_paid": "2026-03-02",
+    "documents": []
   },
   {
     "bill_id": "2663",
@@ -87,7 +96,8 @@
     "total_amt": 26666.91,
     "balance": 0.0,
     "memo": "4\" SDR 11 Conduit for TxDot Crossings",
-    "date_paid": "2026-02-06"
+    "date_paid": "2026-02-06",
+    "documents": []
   },
   {
     "bill_id": "2618",
@@ -96,7 +106,8 @@
     "total_amt": 1230.82,
     "balance": 0.0,
     "memo": "Delivered  - 1-9-26 Rods and clamps\nOriginal PO used was KG1/7\nPd KG Sprocket Amex 1/23/26 CC Receipt attached",
-    "date_paid": "2026-01-23"
+    "date_paid": "2026-01-23",
+    "documents": []
   },
   {
     "bill_id": "2561",
@@ -105,7 +116,8 @@
     "total_amt": 33611.63,
     "balance": 0.0,
     "memo": "Pd KG Sprocket Plat Amex 1/23/26. Receipt is attached.\n\nPO 1035",
-    "date_paid": "2026-01-23"
+    "date_paid": "2026-01-23",
+    "documents": []
   },
   {
     "bill_id": "2384",
@@ -114,7 +126,8 @@
     "total_amt": 27873.94,
     "balance": 0.0,
     "memo": "Pd on Citibank MC 1635 - KG 12-5-25\nDelivery PoD is in attachments. Delivered 12/9/25.",
-    "date_paid": "2025-12-05"
+    "date_paid": "2025-12-05",
+    "documents": []
   },
   {
     "bill_id": "2109",
@@ -123,7 +136,8 @@
     "total_amt": 88.33,
     "balance": 0.0,
     "memo": "Pd on Sprocket Plat Amex - KG.\nETA for delivery - 8/15/25 or prior.",
-    "date_paid": "2025-08-14"
+    "date_paid": "2025-08-14",
+    "documents": []
   },
   {
     "bill_id": "2115",
@@ -132,7 +146,8 @@
     "total_amt": 896.31,
     "balance": 0.0,
     "memo": "Pd on Sprocket Plat Amex - KG.\nETA for delivery - 8/15/25 or prior.",
-    "date_paid": "2025-08-14"
+    "date_paid": "2025-08-14",
+    "documents": []
   },
   {
     "bill_id": "2112",
@@ -141,6 +156,7 @@
     "total_amt": 26889.3,
     "balance": 0.0,
     "memo": "Pd on Sprocket KG Amex- Receipt attached.\nETA - 8/15/25 or prior.",
-    "date_paid": "2025-08-07"
+    "date_paid": "2025-08-07",
+    "documents": []
   }
 ]

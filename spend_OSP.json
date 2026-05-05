@@ -6,7 +6,8 @@
     "total_amt": 11000.0,
     "balance": 0.0,
     "memo": null,
-    "date_paid": "2026-05-11"
+    "date_paid": "2026-05-11",
+    "documents": []
   },
   {
     "bill_id": "2820",
@@ -15,7 +16,8 @@
     "total_amt": 11000.0,
     "balance": 0.0,
     "memo": null,
-    "date_paid": "2026-04-10"
+    "date_paid": "2026-04-10",
+    "documents": []
   },
   {
     "bill_id": "2700",
@@ -24,7 +26,8 @@
     "total_amt": 11000.0,
     "balance": 0.0,
     "memo": "CFW Fiber Project - Director of Construction-Field construction management support",
-    "date_paid": "2026-03-09"
+    "date_paid": "2026-03-09",
+    "documents": []
   },
   {
     "bill_id": "2672",
@@ -33,7 +36,8 @@
     "total_amt": 11000.0,
     "balance": 0.0,
     "memo": "CFW Fiber Project - Director of Construction-Field construction management support",
-    "date_paid": "2026-02-17"
+    "date_paid": "2026-02-17",
+    "documents": []
   },
   {
     "bill_id": "2564",
@@ -42,7 +46,13 @@
     "total_amt": 11000.0,
     "balance": 0.0,
     "memo": "Monthly Invoice",
-    "date_paid": "2026-01-12"
+    "date_paid": "2026-01-12",
+    "documents": [
+      {
+        "filename": "December 2025 Invoice.pdf",
+        "relative_path": "FWF/_unmatched/invoices/December 2025 Invoice.pdf"
+      }
+    ]
   },
   {
     "bill_id": "2376",
@@ -51,7 +61,13 @@
     "total_amt": 11000.0,
     "balance": 0.0,
     "memo": "CFW Fiber Project - Director of Construction-Field construction management support",
-    "date_paid": "2025-12-15"
+    "date_paid": "2025-12-15",
+    "documents": [
+      {
+        "filename": "November 2025 Invoice.pdf",
+        "relative_path": "FWF/_unmatched/invoices/November 2025 Invoice.pdf"
+      }
+    ]
   },
   {
     "bill_id": "2357",
@@ -60,7 +76,8 @@
     "total_amt": 9515.0,
     "balance": 0.0,
     "memo": "CFW Fiber Project - Director of Construction-Field construction management support",
-    "date_paid": "2025-11-19"
+    "date_paid": "2025-11-19",
+    "documents": []
   },
   {
     "bill_id": "2253",
@@ -69,7 +86,8 @@
     "total_amt": 8470.0,
     "balance": 0.0,
     "memo": "Fwd: September Invoice",
-    "date_paid": "2025-10-14"
+    "date_paid": "2025-10-14",
+    "documents": []
   },
   {
     "bill_id": "2167",
@@ -78,7 +96,8 @@
     "total_amt": 8800.0,
     "balance": 0.0,
     "memo": "Fwd: July and August Invoice",
-    "date_paid": "2025-09-12"
+    "date_paid": "2025-09-12",
+    "documents": []
   },
   {
     "bill_id": "2166",
@@ -87,7 +106,8 @@
     "total_amt": 8635.0,
     "balance": 0.0,
     "memo": "Fwd: July and August Invoice",
-    "date_paid": "2025-09-12"
+    "date_paid": "2025-09-12",
+    "documents": []
   },
   {
     "bill_id": "1976",
@@ -96,7 +116,8 @@
     "total_amt": 8112.5,
     "balance": 0.0,
     "memo": "Fwd: June Timesheet",
-    "date_paid": "2025-07-21"
+    "date_paid": "2025-07-21",
+    "documents": []
   },
   {
     "bill_id": "1897",
@@ -105,7 +126,8 @@
     "total_amt": 7480.0,
     "balance": 0.0,
     "memo": "OSP Construction Management",
-    "date_paid": "2025-06-23"
+    "date_paid": "2025-06-23",
+    "documents": []
   },
   {
     "bill_id": "1812",
@@ -114,7 +136,8 @@
     "total_amt": 7672.5,
     "balance": 0.0,
     "memo": "OSP Construction Management",
-    "date_paid": "2025-05-23"
+    "date_paid": "2025-05-23",
+    "documents": []
   },
   {
     "bill_id": "1724",
@@ -123,7 +146,8 @@
     "total_amt": 2282.5,
     "balance": 0.0,
     "memo": "OSP Construction Management",
-    "date_paid": "2025-04-30"
+    "date_paid": "2025-04-30",
+    "documents": []
   },
   {
     "bill_id": "1682",
@@ -132,7 +156,8 @@
     "total_amt": 4757.5,
     "balance": 0.0,
     "memo": "OSP Construction Management",
-    "date_paid": "2025-03-31"
+    "date_paid": "2025-03-31",
+    "documents": []
   },
   {
     "bill_id": "2375",
@@ -141,6 +166,12 @@
     "total_amt": 11000.0,
     "balance": 11000.0,
     "memo": "Monthly Invoice",
-    "date_paid": null
+    "date_paid": null,
+    "documents": [
+      {
+        "filename": "November 2025 Invoice.pdf",
+        "relative_path": "FWF/_unmatched/invoices/November 2025 Invoice.pdf"
+      }
+    ]
   }
 ]
