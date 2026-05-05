@@ -1,6 +1,6 @@
 {
-  "last_run_at": "2026-05-05T17:27:45.591379+00:00",
-  "status": "ERROR",
+  "last_run_at": "2026-05-05T17:35:41.349366+00:00",
+  "status": "WARNING",
   "tabs_written": [
     "phases",
     "phase_subs",
@@ -19,6 +19,6 @@
     "spend_NTXCOM"
   ],
   "source_sheet_id": "19U9tTGngZJH9PlRtGt0J4fRTdHiIj8RTYukwlMir_Pk",
-  "pipeline_version": "26e3bc0",
+  "pipeline_version": "a7d8d15",
   "last_failure_at": "2026-04-28T17:00:04.848330+00:00"
 }
