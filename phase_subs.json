@@ -444,8 +444,8 @@
     "phase_id": "P06",
     "sub_id": "P06-CP01-BACKBONE",
     "planned_ft": 12828,
-    "completed_ft": 7148,
-    "pct_complete": 0.5572,
+    "completed_ft": 7214,
+    "pct_complete": 0.5624,
     "status": "in_progress",
     "inspector": "ANGEL SOTO"
   },
@@ -768,9 +768,9 @@
     "phase_id": "P10",
     "sub_id": "P10-CP02-L1",
     "planned_ft": 5146,
-    "completed_ft": 0,
-    "pct_complete": 0.0,
-    "status": "not_started",
+    "completed_ft": 700,
+    "pct_complete": 0.136,
+    "status": "in_progress",
     "inspector": "ANGEL SOTO"
   },
   {

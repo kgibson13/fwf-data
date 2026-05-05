@@ -23,15 +23,6 @@
     "unextracted_count": 0,
     "invoices": [
       {
-        "doc_id": "UNK-007589",
-        "filename": "SO Invoice INV 031972.pdf",
-        "received_date": "2026-04-30",
-        "invoice_number": "031972",
-        "invoice_date": null,
-        "invoice_amount": 2544.57,
-        "relative_path": "FWF/Galloway/invoices/SO Invoice INV 031972.pdf"
-      },
-      {
         "doc_id": "UNK-007585",
         "filename": "SO Invoice INV 032377.pdf",
         "received_date": "2026-04-30",
@@ -48,6 +39,15 @@
         "invoice_date": null,
         "invoice_amount": 2548.54,
         "relative_path": "FWF/Galloway/invoices/SO Invoice INV 032231.pdf"
+      },
+      {
+        "doc_id": "UNK-007589",
+        "filename": "SO Invoice INV 031972.pdf",
+        "received_date": "2026-04-30",
+        "invoice_number": "031972",
+        "invoice_date": null,
+        "invoice_amount": 2544.57,
+        "relative_path": "FWF/Galloway/invoices/SO Invoice INV 031972.pdf"
       },
       {
         "doc_id": "UNK-000107",
@@ -151,18 +151,18 @@
   },
   {
     "vendor_slug": "Jacqueline_Construction",
-    "invoice_count": 18,
-    "total_amount": 597024.5599999999,
+    "invoice_count": 19,
+    "total_amount": 723929.3599999999,
     "unextracted_count": 1,
     "invoices": [
       {
-        "doc_id": "JAC-008173",
-        "filename": "Invoice# UT26-02080-02 P06-CP01 Worth Heights CC.pdf",
-        "received_date": "2026-05-01",
-        "invoice_number": "UT26-02080-02",
+        "doc_id": "JAC-010262",
+        "filename": "Combined Invoice 05-01-26 Sprocket.pdf",
+        "received_date": "2026-05-05",
+        "invoice_number": "UT26-01007/ (02074/80/48/45)",
         "invoice_date": "2026-05-01",
-        "invoice_amount": 8712.0,
-        "relative_path": "FWF/Jacqueline_Construction/invoices/Invoice# UT26-02080-02 P06-CP01 Worth Heights CC.pdf"
+        "invoice_amount": 126904.8,
+        "relative_path": "FWF/Jacqueline_Construction/invoices/Combined Invoice 05-01-26 Sprocket.pdf"
       },
       {
         "doc_id": "JAC-008177",
@@ -172,6 +172,24 @@
         "invoice_date": "2026-05-01",
         "invoice_amount": 61753.56,
         "relative_path": "FWF/Jacqueline_Construction/invoices/Invoice# UT26-02045-01 P10-CP02-L3-Library NW 6228 Crystal Lake.pdf"
+      },
+      {
+        "doc_id": "JAC-008163",
+        "filename": "Invoice# UT26-02048-01 P10-CP02-BACKBONE 5333 LEA CREST.pdf",
+        "received_date": "2026-05-01",
+        "invoice_number": "UT26-02048-01",
+        "invoice_date": "2026-05-01",
+        "invoice_amount": 9728.4,
+        "relative_path": "FWF/Jacqueline_Construction/invoices/Invoice# UT26-02048-01 P10-CP02-BACKBONE 5333 LEA CREST.pdf"
+      },
+      {
+        "doc_id": "JAC-008173",
+        "filename": "Invoice# UT26-02080-02 P06-CP01 Worth Heights CC.pdf",
+        "received_date": "2026-05-01",
+        "invoice_number": "UT26-02080-02",
+        "invoice_date": "2026-05-01",
+        "invoice_amount": 8712.0,
+        "relative_path": "FWF/Jacqueline_Construction/invoices/Invoice# UT26-02080-02 P06-CP01 Worth Heights CC.pdf"
       },
       {
         "doc_id": "JAC-008170",
@@ -190,15 +208,6 @@
         "invoice_date": "2026-05-01",
         "invoice_amount": 38434.44,
         "relative_path": "FWF/Jacqueline_Construction/invoices/Invoice# UT26-02074-03 P06-CP01-Backbone.pdf"
-      },
-      {
-        "doc_id": "JAC-008163",
-        "filename": "Invoice# UT26-02048-01 P10-CP02-BACKBONE 5333 LEA CREST.pdf",
-        "received_date": "2026-05-01",
-        "invoice_number": "UT26-02048-01",
-        "invoice_date": "2026-05-01",
-        "invoice_amount": 9728.4,
-        "relative_path": "FWF/Jacqueline_Construction/invoices/Invoice# UT26-02048-01 P10-CP02-BACKBONE 5333 LEA CREST.pdf"
       },
       {
         "doc_id": "UNK-000009",
@@ -228,6 +237,15 @@
         "relative_path": "FWF/_unmatched/invoices/Invoice# UT26-02080-01 P06-CP01 Worth Heights CC.pdf"
       },
       {
+        "doc_id": "UNK-000019",
+        "filename": "Invoice# UT26-01007-02 Police Mounted Vegas.pdf",
+        "received_date": "2026-04-24",
+        "invoice_number": "UT26-01007-02",
+        "invoice_date": "2026-04-24",
+        "invoice_amount": 59662.68,
+        "relative_path": "FWF/_unmatched/invoices/Invoice# UT26-01007-02 Police Mounted Vegas.pdf"
+      },
+      {
         "doc_id": "UNK-000013",
         "filename": "Invoice# UT26-01028-03 Marshall Lake Surfside.pdf",
         "received_date": "2026-04-24",
@@ -246,22 +264,13 @@
         "relative_path": "FWF/_unmatched/invoices/Invoice# UT26-02074-02 P06-CP01-Backbone.pdf"
       },
       {
-        "doc_id": "UNK-000019",
-        "filename": "Invoice# UT26-01007-02 Police Mounted Vegas.pdf",
-        "received_date": "2026-04-24",
-        "invoice_number": "UT26-01007-02",
-        "invoice_date": "2026-04-24",
-        "invoice_amount": 59662.68,
-        "relative_path": "FWF/_unmatched/invoices/Invoice# UT26-01007-02 Police Mounted Vegas.pdf"
-      },
-      {
-        "doc_id": "UNK-000057",
-        "filename": "Invoice# UT26-01082-03-Backbone 7400 Hanger.pdf",
+        "doc_id": "UNK-000046",
+        "filename": "Invoice# UT26-01085-02 Eagle Mountain Dam.pdf",
         "received_date": "2026-04-20",
-        "invoice_number": "UT26-01082-03",
+        "invoice_number": "UT26-01085-02",
         "invoice_date": "2026-04-17",
-        "invoice_amount": 28812.12,
-        "relative_path": "FWF/_unmatched/invoices/Invoice# UT26-01082-03-Backbone 7400 Hanger.pdf"
+        "invoice_amount": 17424.0,
+        "relative_path": "FWF/_unmatched/invoices/Invoice# UT26-01085-02 Eagle Mountain Dam.pdf"
       },
       {
         "doc_id": "UNK-000049",
@@ -280,15 +289,6 @@
         "invoice_date": "2026-04-17",
         "invoice_amount": 20185.96,
         "relative_path": "FWF/_unmatched/invoices/Invoice# UT26-01084-01 Eagle Mountain Pump.pdf"
-      },
-      {
-        "doc_id": "UNK-000046",
-        "filename": "Invoice# UT26-01085-02 Eagle Mountain Dam.pdf",
-        "received_date": "2026-04-20",
-        "invoice_number": "UT26-01085-02",
-        "invoice_date": "2026-04-17",
-        "invoice_amount": 17424.0,
-        "relative_path": "FWF/_unmatched/invoices/Invoice# UT26-01085-02 Eagle Mountain Dam.pdf"
       },
       {
         "doc_id": "UNK-000052",
@@ -316,24 +316,24 @@
         "invoice_date": "2026-04-17",
         "invoice_amount": 24016.08,
         "relative_path": "FWF/_unmatched/invoices/Invoice# UT26-01007-01 Police Mounted Vegas.pdf"
+      },
+      {
+        "doc_id": "UNK-000057",
+        "filename": "Invoice# UT26-01082-03-Backbone 7400 Hanger.pdf",
+        "received_date": "2026-04-20",
+        "invoice_number": "UT26-01082-03",
+        "invoice_date": "2026-04-17",
+        "invoice_amount": 28812.12,
+        "relative_path": "FWF/_unmatched/invoices/Invoice# UT26-01082-03-Backbone 7400 Hanger.pdf"
       }
     ]
   },
   {
     "vendor_slug": "LIT_Services",
     "invoice_count": 4,
-    "total_amount": 200974.94999999998,
+    "total_amount": 200974.95,
     "unextracted_count": 0,
     "invoices": [
-      {
-        "doc_id": "LIT-000095",
-        "filename": "2026.538.pdf",
-        "received_date": "2026-04-06",
-        "invoice_number": "2026",
-        "invoice_date": null,
-        "invoice_amount": 77061.6,
-        "relative_path": "FWF/LIT_Services/invoices/2026.538.pdf"
-      },
       {
         "doc_id": "LIT-000093",
         "filename": "2026.540.pdf",
@@ -342,6 +342,15 @@
         "invoice_date": null,
         "invoice_amount": 52449.65,
         "relative_path": "FWF/LIT_Services/invoices/2026.540.pdf"
+      },
+      {
+        "doc_id": "LIT-000096",
+        "filename": "2026.539.pdf",
+        "received_date": "2026-04-06",
+        "invoice_number": "2026",
+        "invoice_date": null,
+        "invoice_amount": 24032.8,
+        "relative_path": "FWF/LIT_Services/invoices/2026.539.pdf"
       },
       {
         "doc_id": "LIT-000094",
@@ -353,13 +362,13 @@
         "relative_path": "FWF/LIT_Services/invoices/2026.541.pdf"
       },
       {
-        "doc_id": "LIT-000096",
-        "filename": "2026.539.pdf",
+        "doc_id": "LIT-000095",
+        "filename": "2026.538.pdf",
         "received_date": "2026-04-06",
         "invoice_number": "2026",
         "invoice_date": null,
-        "invoice_amount": 24032.8,
-        "relative_path": "FWF/LIT_Services/invoices/2026.539.pdf"
+        "invoice_amount": 77061.6,
+        "relative_path": "FWF/LIT_Services/invoices/2026.538.pdf"
       }
     ]
   },
@@ -405,13 +414,13 @@
     "unextracted_count": 0,
     "invoices": [
       {
-        "doc_id": "UNK-000255",
-        "filename": "CFW - Backbone Phase 2_06-24-25 (23 pages).pdf",
+        "doc_id": "UNK-000256",
+        "filename": "Backbone Phase 1-REVISED - P&P (33 pages).pdf",
         "received_date": "2026-01-05",
         "invoice_number": null,
         "invoice_date": null,
-        "invoice_amount": 76116.0,
-        "relative_path": "FWF/Sunrise_Telecom/invoices/CFW - Backbone Phase 2_06-24-25 (23 pages).pdf"
+        "invoice_amount": 76102.0,
+        "relative_path": "FWF/Sunrise_Telecom/invoices/Backbone Phase 1-REVISED - P&P (33 pages).pdf"
       },
       {
         "doc_id": "UNK-000257",
@@ -423,13 +432,13 @@
         "relative_path": "FWF/Sunrise_Telecom/invoices/CFW - Backbone Phase 4_06-24-25 (21 pages).pdf"
       },
       {
-        "doc_id": "UNK-000256",
-        "filename": "Backbone Phase 1-REVISED - P&P (33 pages).pdf",
+        "doc_id": "UNK-000255",
+        "filename": "CFW - Backbone Phase 2_06-24-25 (23 pages).pdf",
         "received_date": "2026-01-05",
         "invoice_number": null,
         "invoice_date": null,
-        "invoice_amount": 76102.0,
-        "relative_path": "FWF/Sunrise_Telecom/invoices/Backbone Phase 1-REVISED - P&P (33 pages).pdf"
+        "invoice_amount": 76116.0,
+        "relative_path": "FWF/Sunrise_Telecom/invoices/CFW - Backbone Phase 2_06-24-25 (23 pages).pdf"
       }
     ]
   },
@@ -610,13 +619,13 @@
         "relative_path": "FWF/_unmatched/invoices/BillFacePage (66).pdf"
       },
       {
-        "doc_id": "UNK-000076",
-        "filename": "BillFacePage (61).pdf",
+        "doc_id": "UNK-000079",
+        "filename": "BillFacePage (64).pdf",
         "received_date": "2026-04-14",
         "invoice_number": null,
-        "invoice_date": "2026-03-30",
+        "invoice_date": "2026-04-02",
         "invoice_amount": 2055.0,
-        "relative_path": "FWF/_unmatched/invoices/BillFacePage (61).pdf"
+        "relative_path": "FWF/_unmatched/invoices/BillFacePage (64).pdf"
       },
       {
         "doc_id": "UNK-000077",
@@ -637,6 +646,15 @@
         "relative_path": "FWF/_unmatched/invoices/BillFacePage (60).pdf"
       },
       {
+        "doc_id": "UNK-000076",
+        "filename": "BillFacePage (61).pdf",
+        "received_date": "2026-04-14",
+        "invoice_number": null,
+        "invoice_date": "2026-03-30",
+        "invoice_amount": 2055.0,
+        "relative_path": "FWF/_unmatched/invoices/BillFacePage (61).pdf"
+      },
+      {
         "doc_id": "UNK-000080",
         "filename": "BillFacePage (65).pdf",
         "received_date": "2026-04-14",
@@ -653,15 +671,6 @@
         "invoice_date": "2026-03-30",
         "invoice_amount": 2055.0,
         "relative_path": "FWF/_unmatched/invoices/BillFacePage (63).pdf"
-      },
-      {
-        "doc_id": "UNK-000079",
-        "filename": "BillFacePage (64).pdf",
-        "received_date": "2026-04-14",
-        "invoice_number": null,
-        "invoice_date": "2026-04-02",
-        "invoice_amount": 2055.0,
-        "relative_path": "FWF/_unmatched/invoices/BillFacePage (64).pdf"
       }
     ]
   }
