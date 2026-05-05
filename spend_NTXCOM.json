@@ -205,16 +205,6 @@
     "documents": []
   },
   {
-    "bill_id": "2165",
-    "date": "2025-08-28",
-    "doc_num": "1104",
-    "total_amt": 31550.0,
-    "balance": 0.0,
-    "memo": "Fwd: New payment request from NTXCOM - invoice 1104",
-    "date_paid": "2025-09-12",
-    "documents": []
-  },
-  {
     "bill_id": "2075",
     "date": "2025-08-04",
     "doc_num": "1100",

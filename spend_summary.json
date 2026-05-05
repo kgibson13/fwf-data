@@ -73,19 +73,19 @@
     "vendor": "NTXCOM \u2013 Construction (Fibertex)",
     "category": "construction",
     "tab_suffix": "NTXCOM_Construction",
-    "bills_count": 2,
-    "total_billed": 122706.68,
-    "total_paid": 122706.68,
+    "bills_count": 3,
+    "total_billed": 154256.68,
+    "total_paid": 154256.68,
     "outstanding": 0.0,
-    "latest_bill_date": "2025-03-27"
+    "latest_bill_date": "2025-08-28"
   },
   {
     "vendor": "NTXCOM, LLC",
     "category": "management",
     "tab_suffix": "NTXCOM",
-    "bills_count": 18,
-    "total_billed": 232719.09,
-    "total_paid": 199299.2,
+    "bills_count": 17,
+    "total_billed": 201169.09,
+    "total_paid": 167749.2,
     "outstanding": 18207.65,
     "latest_bill_date": "2026-05-01"
   }

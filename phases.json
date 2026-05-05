@@ -10,7 +10,7 @@
     "permitted_ft": null,
     "handholes_planned": 0,
     "handholes_completed": 39,
-    "last_tracker_date": "2026-05-04"
+    "last_tracker_date": "2026-05-05"
   },
   {
     "phase_id": "P02",
@@ -31,12 +31,12 @@
     "contractor_prime": "Sunrise",
     "contractor_sub": "Customized Tech",
     "planned_ft": 46305,
-    "completed_ft": 9754,
-    "pct_complete": 0.2106,
+    "completed_ft": 9977,
+    "pct_complete": 0.2155,
     "permitted_ft": null,
     "handholes_planned": 9,
     "handholes_completed": 0,
-    "last_tracker_date": "2026-05-04"
+    "last_tracker_date": "2026-05-05"
   },
   {
     "phase_id": "P04",
@@ -57,12 +57,12 @@
     "contractor_prime": "Sunrise",
     "contractor_sub": "Elex",
     "planned_ft": 74618,
-    "completed_ft": 41152,
-    "pct_complete": 0.5515,
+    "completed_ft": 42628,
+    "pct_complete": 0.5713,
     "permitted_ft": null,
     "handholes_planned": 29,
     "handholes_completed": 29,
-    "last_tracker_date": "2026-05-04"
+    "last_tracker_date": "2026-05-05"
   },
   {
     "phase_id": "P06",
