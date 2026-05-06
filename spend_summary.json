@@ -53,11 +53,11 @@
     "vendor": "Eagle 1 Resources",
     "category": "engineering",
     "tab_suffix": "Eagle1",
-    "bills_count": 5,
-    "total_billed": 7500.0,
-    "total_paid": 0.0,
-    "outstanding": 7500.0,
-    "latest_bill_date": "2026-04-28"
+    "bills_count": 48,
+    "total_billed": 76300.0,
+    "total_paid": 76300.0,
+    "outstanding": 0.0,
+    "latest_bill_date": "2026-05-06"
   },
   {
     "vendor": "Brandon Henline / OSP And Design Consultants LLC",
