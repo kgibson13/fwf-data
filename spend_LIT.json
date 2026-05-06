@@ -1,5 +1,45 @@
 [
   {
+    "bill_id": "3104",
+    "date": "2026-04-06",
+    "doc_num": "2026.540",
+    "total_amt": 52449.65,
+    "balance": 52449.65,
+    "memo": null,
+    "date_paid": null,
+    "documents": []
+  },
+  {
+    "bill_id": "3103",
+    "date": "2026-04-06",
+    "doc_num": "2026.541",
+    "total_amt": 47430.9,
+    "balance": 47430.9,
+    "memo": null,
+    "date_paid": null,
+    "documents": []
+  },
+  {
+    "bill_id": "3102",
+    "date": "2026-04-06",
+    "doc_num": "2026.538",
+    "total_amt": 77061.6,
+    "balance": 77061.6,
+    "memo": null,
+    "date_paid": null,
+    "documents": []
+  },
+  {
+    "bill_id": "3101",
+    "date": "2026-04-06",
+    "doc_num": "2026.539",
+    "total_amt": 24032.8,
+    "balance": 24032.8,
+    "memo": null,
+    "date_paid": null,
+    "documents": []
+  },
+  {
     "bill_id": "2682",
     "date": "2026-02-03",
     "doc_num": "2026.176",

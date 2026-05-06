@@ -95,6 +95,16 @@
     ]
   },
   {
+    "bill_id": "3100",
+    "date": "2026-02-01",
+    "doc_num": "1121",
+    "total_amt": 8254.06,
+    "balance": 8254.06,
+    "memo": null,
+    "date_paid": null,
+    "documents": []
+  },
+  {
     "bill_id": "2646",
     "date": "2026-01-21",
     "doc_num": "1119",
