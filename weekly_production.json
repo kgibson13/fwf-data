@@ -229,5 +229,26 @@
     "jacqueline_ft": 3645,
     "total_ft": 22750,
     "note": null
+  },
+  {
+    "week_end": "2026-04-26",
+    "sunrise_ft": 28973,
+    "jacqueline_ft": 5519,
+    "total_ft": 34492,
+    "note": "Tracker catch-up (auto-computed from phases table)"
+  },
+  {
+    "week_end": "2026-05-03",
+    "sunrise_ft": 8163,
+    "jacqueline_ft": 5023,
+    "total_ft": 13186,
+    "note": null
+  },
+  {
+    "week_end": "2026-05-10",
+    "sunrise_ft": 2799,
+    "jacqueline_ft": 66,
+    "total_ft": 2865,
+    "note": "Partial week (through 2026-05-05)"
   }
 ]

@@ -1,5 +1,5 @@
 {
-  "last_run_at": "2026-05-06T13:00:03.163342+00:00",
+  "last_run_at": "2026-05-06T13:44:44.715747+00:00",
   "status": "WARNING",
   "tabs_written": [
     "phases",
@@ -19,6 +19,6 @@
     "spend_NTXCOM"
   ],
   "source_sheet_id": "19U9tTGngZJH9PlRtGt0J4fRTdHiIj8RTYukwlMir_Pk",
-  "pipeline_version": "1f25db8",
+  "pipeline_version": "04c2cb3",
   "last_failure_at": "2026-04-28T17:00:04.848330+00:00"
 }

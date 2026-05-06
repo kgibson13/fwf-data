@@ -444,8 +444,8 @@
     "phase_id": "P06",
     "sub_id": "P06-CP01-BACKBONE",
     "planned_ft": 12828,
-    "completed_ft": 7214,
-    "pct_complete": 0.5624,
+    "completed_ft": 8314,
+    "pct_complete": 0.6481,
     "status": "in_progress",
     "inspector": "ANGEL SOTO"
   },
@@ -516,9 +516,9 @@
     "phase_id": "P06",
     "sub_id": "PARD-HIGHLAND HILLS-CC",
     "planned_ft": 3503,
-    "completed_ft": 0,
-    "pct_complete": 0.0,
-    "status": "not_started",
+    "completed_ft": 600,
+    "pct_complete": 0.1713,
+    "status": "in_progress",
     "inspector": "ANGEL SOTO"
   },
   {
@@ -543,9 +543,9 @@
     "phase_id": "P06",
     "sub_id": "P06-CP02-L4",
     "planned_ft": 4660,
-    "completed_ft": 0,
-    "pct_complete": 0.0,
-    "status": "not_started",
+    "completed_ft": 400,
+    "pct_complete": 0.0858,
+    "status": "in_progress",
     "inspector": "ANGEL SOTO"
   },
   {
@@ -750,8 +750,8 @@
     "phase_id": "P10",
     "sub_id": "P10-CP02-L3",
     "planned_ft": 5025,
-    "completed_ft": 4253,
-    "pct_complete": 0.8464,
+    "completed_ft": 4464,
+    "pct_complete": 0.8884,
     "status": "in_progress",
     "inspector": "ANGEL SOTO"
   },
@@ -768,8 +768,8 @@
     "phase_id": "P10",
     "sub_id": "P10-CP02-L1",
     "planned_ft": 5146,
-    "completed_ft": 700,
-    "pct_complete": 0.136,
+    "completed_ft": 1850,
+    "pct_complete": 0.3595,
     "status": "in_progress",
     "inspector": "ANGEL SOTO"
   },
@@ -777,8 +777,8 @@
     "phase_id": "P10",
     "sub_id": "P10-CP02 BACKBONE",
     "planned_ft": 8871,
-    "completed_ft": 670,
-    "pct_complete": 0.0755,
+    "completed_ft": 971,
+    "pct_complete": 0.1095,
     "status": "in_progress",
     "inspector": "ANGEL SOTO"
   },
