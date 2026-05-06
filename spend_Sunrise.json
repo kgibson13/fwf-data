@@ -32,6 +32,14 @@
         "relative_path": "FWF/Sunrise_Telecom/invoices/Phase 4 UT25-03943 Invoice #2 3-9-2026.pdf"
       },
       {
+        "filename": "Phase 4 UT25-03944 Invoice #2 3-9-2026.pdf",
+        "relative_path": "FWF/Sunrise_Telecom/invoices/Phase 4 UT25-03944 Invoice #2 3-9-2026.pdf"
+      },
+      {
+        "filename": "Phase 2 UT25-02277 Invoice #2 3-9-2026.pdf",
+        "relative_path": "FWF/Sunrise_Telecom/invoices/Phase 2 UT25-02277 Invoice #2 3-9-2026.pdf"
+      },
+      {
         "filename": "Phase 3 UT25-06399 Invoice #2 3-9-2026.pdf",
         "relative_path": "FWF/Sunrise_Telecom/invoices/Phase 3 UT25-06399 Invoice #2 3-9-2026.pdf"
       },
@@ -44,16 +52,8 @@
         "relative_path": "FWF/Sunrise_Telecom/invoices/Phase 1 UT25-02269 Invoice #1 3-9-2026.pdf"
       },
       {
-        "filename": "Phase 4 UT25-03944 Invoice #2 3-9-2026.pdf",
-        "relative_path": "FWF/Sunrise_Telecom/invoices/Phase 4 UT25-03944 Invoice #2 3-9-2026.pdf"
-      },
-      {
         "filename": "Phase 1 UT25-02271 Invoice #1 3-9-2026.pdf",
         "relative_path": "FWF/Sunrise_Telecom/invoices/Phase 1 UT25-02271 Invoice #1 3-9-2026.pdf"
-      },
-      {
-        "filename": "Phase 2 UT25-02277 Invoice #2 3-9-2026.pdf",
-        "relative_path": "FWF/Sunrise_Telecom/invoices/Phase 2 UT25-02277 Invoice #2 3-9-2026.pdf"
       },
       {
         "filename": "Sprocket invoice #3.pdf",
@@ -88,6 +88,19 @@
     "balance": 0.0,
     "memo": null,
     "date_paid": "2026-01-15",
-    "documents": []
+    "documents": [
+      {
+        "filename": "Backbone Phase 1-REVISED - P&P (33 pages).pdf",
+        "relative_path": "FWF/Sunrise_Telecom/invoices/Backbone Phase 1-REVISED - P&P (33 pages).pdf"
+      },
+      {
+        "filename": "CFW - Backbone Phase 4_06-24-25 (21 pages).pdf",
+        "relative_path": "FWF/Sunrise_Telecom/invoices/CFW - Backbone Phase 4_06-24-25 (21 pages).pdf"
+      },
+      {
+        "filename": "CFW - Backbone Phase 2_06-24-25 (23 pages).pdf",
+        "relative_path": "FWF/Sunrise_Telecom/invoices/CFW - Backbone Phase 2_06-24-25 (23 pages).pdf"
+      }
+    ]
   }
 ]

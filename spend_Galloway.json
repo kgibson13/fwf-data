@@ -47,7 +47,12 @@
     "balance": 0.0,
     "memo": "60 EA delivered 2/7/2026 to Sunrise\n60 EA delivered 2/11/2026 to Sunrise\n60 EA delivered 2/12/2026 to Jacquline\n60 EA delivered 3/30/27 to Jacqueline",
     "date_paid": "2026-04-22",
-    "documents": []
+    "documents": [
+      {
+        "filename": "SO Invoice INV 029535.pdf",
+        "relative_path": "FWF/Galloway/invoices/SO Invoice INV 029535.pdf"
+      }
+    ]
   },
   {
     "bill_id": "2805",
@@ -57,7 +62,12 @@
     "balance": 0.0,
     "memo": "60 EA Delivered 3/20/26 to Jacqueline",
     "date_paid": "2026-04-06",
-    "documents": []
+    "documents": [
+      {
+        "filename": "SO Invoice INV 027510.pdf",
+        "relative_path": "FWF/Galloway/invoices/SO Invoice INV 027510.pdf"
+      }
+    ]
   },
   {
     "bill_id": "2803",
@@ -77,7 +87,12 @@
     "balance": 0.0,
     "memo": "Initial 2026 Delivery of  60 EA Delivered 2/6/2026",
     "date_paid": "2026-03-02",
-    "documents": []
+    "documents": [
+      {
+        "filename": "SO Invoice INV 024862.pdf",
+        "relative_path": "FWF/Galloway/invoices/SO Invoice INV 024862.pdf"
+      }
+    ]
   },
   {
     "bill_id": "2666",
@@ -87,7 +102,12 @@
     "balance": 0.0,
     "memo": "Initial 2026 Delivery of  60 EA delivered 2/6/2026",
     "date_paid": "2026-03-02",
-    "documents": []
+    "documents": [
+      {
+        "filename": "SO Invoice INV 024861.pdf",
+        "relative_path": "FWF/Galloway/invoices/SO Invoice INV 024861.pdf"
+      }
+    ]
   },
   {
     "bill_id": "2663",
@@ -97,7 +117,12 @@
     "balance": 0.0,
     "memo": "4\" SDR 11 Conduit for TxDot Crossings",
     "date_paid": "2026-02-06",
-    "documents": []
+    "documents": [
+      {
+        "filename": "SO Invoice INV 024654.pdf",
+        "relative_path": "FWF/Galloway/invoices/SO Invoice INV 024654.pdf"
+      }
+    ]
   },
   {
     "bill_id": "2618",
@@ -107,7 +132,12 @@
     "balance": 0.0,
     "memo": "Delivered  - 1-9-26 Rods and clamps\nOriginal PO used was KG1/7\nPd KG Sprocket Amex 1/23/26 CC Receipt attached",
     "date_paid": "2026-01-23",
-    "documents": []
+    "documents": [
+      {
+        "filename": "SO Invoice INV 022631.pdf",
+        "relative_path": "FWF/Galloway/invoices/SO Invoice INV 022631.pdf"
+      }
+    ]
   },
   {
     "bill_id": "2561",
@@ -117,7 +147,12 @@
     "balance": 0.0,
     "memo": "Pd KG Sprocket Plat Amex 1/23/26. Receipt is attached.\n\nPO 1035",
     "date_paid": "2026-01-23",
-    "documents": []
+    "documents": [
+      {
+        "filename": "SO Invoice INV 022511.pdf",
+        "relative_path": "FWF/Galloway/invoices/SO Invoice INV 022511.pdf"
+      }
+    ]
   },
   {
     "bill_id": "2384",
