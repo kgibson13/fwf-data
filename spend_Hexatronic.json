@@ -94,9 +94,9 @@
     "date": "2026-04-09",
     "doc_num": "INV005311",
     "total_amt": 35419.4,
-    "balance": 35419.4,
+    "balance": 0.0,
     "memo": "12 Reels Received JAC 4/8/26 - The invoice has Sunrise as ship to but was actually JAC",
-    "date_paid": null,
+    "date_paid": "2026-05-13",
     "documents": [
       {
         "filename": "Sales Invoice - INV005327 - Sprocket Networks.PDF",
@@ -109,9 +109,9 @@
     "date": "2026-04-09",
     "doc_num": "INV005327",
     "total_amt": 35419.4,
-    "balance": 35419.4,
+    "balance": 0.0,
     "memo": "12 Reels Received JAC 3/30/26\n12 Reels Received JAC 3/30/26\n12 Reels Received Sunrise 4/7/26\n12 Reels Received Sunrise 4/8/26\nPacking Slips attached.",
-    "date_paid": null,
+    "date_paid": "2026-05-08",
     "documents": [
       {
         "filename": "Sales Invoice - INV005311 - Sprocket Networks.PDF",

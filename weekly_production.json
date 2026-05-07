@@ -268,7 +268,7 @@
     "sunrise_ft": 28973,
     "jacqueline_ft": 5519,
     "total_ft": 34492,
-    "note": "Tracker catch-up (auto-computed from phases table) \u00b7 Weather: 0/5 weekdays affected (clean)",
+    "note": "Tracker catch-up (auto-computed from phases table)",
     "breakdown": [
       {
         "tracker_date": "2026-04-24",
@@ -319,7 +319,7 @@
     "sunrise_ft": 8163,
     "jacqueline_ft": 5023,
     "total_ft": 13186,
-    "note": "Weather: 0/5 weekdays affected (clean)",
+    "note": null,
     "breakdown": [
       {
         "tracker_date": "2026-04-28",
@@ -376,7 +376,7 @@
     "sunrise_ft": 4461,
     "jacqueline_ft": 2166,
     "total_ft": 6627,
-    "note": "Partial week (through 2026-05-06) \u00b7 Weather: 1/3 weekdays w/ adverse conditions (Wed 5/06: rain (0.27\"))",
+    "note": "Partial week (through 2026-05-06)",
     "breakdown": [
       {
         "tracker_date": "2026-05-04",
