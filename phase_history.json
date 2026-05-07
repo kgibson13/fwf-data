@@ -1,163 +1,453 @@
 [
   {
-    "phase_id": "P01",
+    "phase_id": "P05",
     "contractor": "Sunrise",
-    "tracker_date": "2026-04-16",
-    "tracker_file": "2026-04-16__Sprocket_Tracker.xlsx",
-    "completed_ft": 36902,
-    "planned_ft": 79023,
-    "delta_ft": 36902,
-    "pct_complete": 0.467
+    "tracker_date": "2026-05-07",
+    "tracker_file": "",
+    "completed_ft": 45372,
+    "planned_ft": 74618,
+    "pct_complete": 0.6081,
+    "delta_ft": 2744
+  },
+  {
+    "phase_id": "P03",
+    "contractor": "Sunrise",
+    "tracker_date": "2026-05-07",
+    "tracker_file": "",
+    "completed_ft": 10354,
+    "planned_ft": 46305,
+    "pct_complete": 0.2236,
+    "delta_ft": 377
   },
   {
     "phase_id": "P01",
     "contractor": "Sunrise",
-    "tracker_date": "2026-04-20",
-    "tracker_file": "2026-04-20__Sprocket_Tracker.xlsx",
-    "completed_ft": 36902,
-    "planned_ft": 79023,
-    "delta_ft": 0,
-    "pct_complete": 0.467
-  },
-  {
-    "phase_id": "P01",
-    "contractor": "Sunrise",
-    "tracker_date": "2026-04-27",
-    "tracker_file": "2026-04-27__pipeline_run_2ab411e",
+    "tracker_date": "2026-05-07",
+    "tracker_file": "",
     "completed_ft": 36855,
     "planned_ft": 87640,
     "pct_complete": 0.4205,
-    "delta_ft": -47
-  },
-  {
-    "phase_id": "P02",
-    "contractor": "Jacqueline",
-    "tracker_date": "2026-04-16",
-    "tracker_file": "2026-04-16__Sprocket_Tracker_4_15_2026_2.xlsx",
-    "completed_ft": 54883,
-    "planned_ft": 59456,
-    "delta_ft": 54883,
-    "pct_complete": 0.9231
-  },
-  {
-    "phase_id": "P02",
-    "contractor": "Jacqueline",
-    "tracker_date": "2026-04-17",
-    "tracker_file": "2026-04-17__Sprocket_Tracker_4_16_2026_2.xlsx",
-    "completed_ft": 54883,
-    "planned_ft": 59456,
-    "delta_ft": 0,
-    "pct_complete": 0.9231
-  },
-  {
-    "phase_id": "P02",
-    "contractor": "Jacqueline",
-    "tracker_date": "2026-04-20",
-    "tracker_file": "2026-04-20__Sprocket_Tracker_4_17_2026_2.xlsx",
-    "completed_ft": 54883,
-    "planned_ft": 59456,
-    "delta_ft": 0,
-    "pct_complete": 0.9231
-  },
-  {
-    "phase_id": "P02",
-    "contractor": "Jacqueline",
-    "tracker_date": "2026-04-24",
-    "tracker_file": "2026-04-24__pipeline_run_2ab411e",
-    "completed_ft": 54883,
-    "planned_ft": 99579,
-    "pct_complete": 0.5512,
     "delta_ft": 0
   },
   {
-    "phase_id": "P03",
+    "phase_id": "P10",
+    "contractor": "TBD",
+    "tracker_date": "2026-05-06",
+    "tracker_file": "",
+    "completed_ft": 7285,
+    "planned_ft": 43063,
+    "pct_complete": 0.1692,
+    "delta_ft": 1662
+  },
+  {
+    "phase_id": "P09",
+    "contractor": "Jacqueline",
+    "tracker_date": "2026-05-06",
+    "tracker_file": "",
+    "completed_ft": 84986,
+    "planned_ft": 93779,
+    "pct_complete": 0.9062,
+    "delta_ft": 0
+  },
+  {
+    "phase_id": "P06",
+    "contractor": "Jacqueline",
+    "tracker_date": "2026-05-06",
+    "tracker_file": "",
+    "completed_ft": 10743,
+    "planned_ft": 141190,
+    "pct_complete": 0.0761,
+    "delta_ft": 2100
+  },
+  {
+    "phase_id": "P04",
     "contractor": "Sunrise",
-    "tracker_date": "2026-04-16",
-    "tracker_file": "2026-04-16__Sprocket_Tracker.xlsx",
-    "completed_ft": 8109,
-    "planned_ft": 34485,
-    "delta_ft": 8109,
-    "pct_complete": 0.2351
-  },
-  {
-    "phase_id": "P03",
-    "contractor": "Sunrise",
-    "tracker_date": "2026-04-20",
-    "tracker_file": "2026-04-20__Sprocket_Tracker.xlsx",
-    "completed_ft": 8454,
-    "planned_ft": 34485,
-    "delta_ft": 345,
-    "pct_complete": 0.2452
-  },
-  {
-    "phase_id": "P03",
-    "contractor": "Sunrise",
-    "tracker_date": "2026-04-27",
-    "tracker_file": "2026-04-27__pipeline_run_2ab411e",
-    "completed_ft": 8990,
-    "planned_ft": 46305,
-    "pct_complete": 0.1941,
-    "delta_ft": 536
-  },
-  {
-    "phase_id": "P04",
-    "contractor": "Jacqueline",
-    "tracker_date": "2026-04-16",
-    "tracker_file": "2026-04-16__Sprocket_Tracker_4_15_2026_2.xlsx",
-    "completed_ft": 52567,
-    "planned_ft": 64816,
-    "delta_ft": 52567,
-    "pct_complete": 0.811
-  },
-  {
-    "phase_id": "P04",
-    "contractor": "Jacqueline",
-    "tracker_date": "2026-04-17",
-    "tracker_file": "2026-04-17__Sprocket_Tracker_4_16_2026_2.xlsx",
-    "completed_ft": 52567,
-    "planned_ft": 64816,
-    "delta_ft": 0,
-    "pct_complete": 0.811
-  },
-  {
-    "phase_id": "P04",
-    "contractor": "Jacqueline",
-    "tracker_date": "2026-04-20",
-    "tracker_file": "2026-04-20__Sprocket_Tracker_4_17_2026_2.xlsx",
-    "completed_ft": 52567,
-    "planned_ft": 64816,
-    "delta_ft": 0,
-    "pct_complete": 0.811
-  },
-  {
-    "phase_id": "P04",
-    "contractor": "Jacqueline",
-    "tracker_date": "2026-04-24",
-    "tracker_file": "2026-04-24__pipeline_run_2ab411e",
+    "tracker_date": "2026-05-06",
+    "tracker_file": "",
     "completed_ft": 52567,
     "planned_ft": 74148,
     "pct_complete": 0.7089,
     "delta_ft": 0
   },
   {
-    "phase_id": "P05",
+    "phase_id": "P02",
     "contractor": "Sunrise",
-    "tracker_date": "2026-04-16",
-    "tracker_file": "2026-04-16__Sprocket_Tracker.xlsx",
-    "completed_ft": 27588,
-    "planned_ft": 77752,
-    "delta_ft": 27588,
-    "pct_complete": 0.3548
+    "tracker_date": "2026-05-06",
+    "tracker_file": "",
+    "completed_ft": 54883,
+    "planned_ft": 99579,
+    "pct_complete": 0.5512,
+    "delta_ft": 0
+  },
+  {
+    "phase_id": "P10",
+    "contractor": "TBD",
+    "tracker_date": "2026-05-05",
+    "tracker_file": "",
+    "completed_ft": 5623,
+    "planned_ft": 43063,
+    "pct_complete": 0.1306,
+    "delta_ft": 700
+  },
+  {
+    "phase_id": "P09",
+    "contractor": "Jacqueline",
+    "tracker_date": "2026-05-05",
+    "tracker_file": "",
+    "completed_ft": 84986,
+    "planned_ft": 93779,
+    "pct_complete": 0.9062,
+    "delta_ft": 0
+  },
+  {
+    "phase_id": "P06",
+    "contractor": "Jacqueline",
+    "tracker_date": "2026-05-05",
+    "tracker_file": "",
+    "completed_ft": 8643,
+    "planned_ft": 141190,
+    "pct_complete": 0.0612,
+    "delta_ft": 66
   },
   {
     "phase_id": "P05",
     "contractor": "Sunrise",
-    "tracker_date": "2026-04-20",
-    "tracker_file": "2026-04-20__Sprocket_Tracker.xlsx",
-    "completed_ft": 31395,
-    "planned_ft": 77752,
-    "delta_ft": 3807,
-    "pct_complete": 0.4038
+    "tracker_date": "2026-05-05",
+    "tracker_file": "",
+    "completed_ft": 42628,
+    "planned_ft": 74618,
+    "pct_complete": 0.5713,
+    "delta_ft": 1476
+  },
+  {
+    "phase_id": "P04",
+    "contractor": "Sunrise",
+    "tracker_date": "2026-05-05",
+    "tracker_file": "",
+    "completed_ft": 52567,
+    "planned_ft": 74148,
+    "pct_complete": 0.7089,
+    "delta_ft": 0
+  },
+  {
+    "phase_id": "P03",
+    "contractor": "Sunrise",
+    "tracker_date": "2026-05-05",
+    "tracker_file": "",
+    "completed_ft": 9977,
+    "planned_ft": 46305,
+    "pct_complete": 0.2155,
+    "delta_ft": 223
+  },
+  {
+    "phase_id": "P02",
+    "contractor": "Sunrise",
+    "tracker_date": "2026-05-05",
+    "tracker_file": "",
+    "completed_ft": 54883,
+    "planned_ft": 99579,
+    "pct_complete": 0.5512,
+    "delta_ft": 0
+  },
+  {
+    "phase_id": "P01",
+    "contractor": "Sunrise",
+    "tracker_date": "2026-05-05",
+    "tracker_file": "",
+    "completed_ft": 36855,
+    "planned_ft": 87640,
+    "pct_complete": 0.4205,
+    "delta_ft": 0
+  },
+  {
+    "phase_id": "P10",
+    "contractor": "TBD",
+    "tracker_date": "2026-05-04",
+    "tracker_file": "",
+    "completed_ft": 4923,
+    "planned_ft": 43063,
+    "pct_complete": 0.1143,
+    "delta_ft": -126
+  },
+  {
+    "phase_id": "P09",
+    "contractor": "Jacqueline",
+    "tracker_date": "2026-05-04",
+    "tracker_file": "",
+    "completed_ft": 84986,
+    "planned_ft": 93779,
+    "pct_complete": 0.9062,
+    "delta_ft": 0
+  },
+  {
+    "phase_id": "P06",
+    "contractor": "Jacqueline",
+    "tracker_date": "2026-05-04",
+    "tracker_file": "",
+    "completed_ft": 8577,
+    "planned_ft": 141190,
+    "pct_complete": 0.0607,
+    "delta_ft": 243
+  },
+  {
+    "phase_id": "P05",
+    "contractor": "Sunrise",
+    "tracker_date": "2026-05-04",
+    "tracker_file": "",
+    "completed_ft": 41152,
+    "planned_ft": 74618,
+    "pct_complete": 0.5515,
+    "delta_ft": 0
+  },
+  {
+    "phase_id": "P04",
+    "contractor": "Sunrise",
+    "tracker_date": "2026-05-04",
+    "tracker_file": "",
+    "completed_ft": 52567,
+    "planned_ft": 74148,
+    "pct_complete": 0.7089,
+    "delta_ft": 0
+  },
+  {
+    "phase_id": "P03",
+    "contractor": "Sunrise",
+    "tracker_date": "2026-05-04",
+    "tracker_file": "",
+    "completed_ft": 9754,
+    "planned_ft": 46305,
+    "pct_complete": 0.2106,
+    "delta_ft": 400
+  },
+  {
+    "phase_id": "P02",
+    "contractor": "Sunrise",
+    "tracker_date": "2026-05-04",
+    "tracker_file": "",
+    "completed_ft": 54883,
+    "planned_ft": 99579,
+    "pct_complete": 0.5512,
+    "delta_ft": 0
+  },
+  {
+    "phase_id": "P01",
+    "contractor": "Sunrise",
+    "tracker_date": "2026-05-04",
+    "tracker_file": "",
+    "completed_ft": 36855,
+    "planned_ft": 87640,
+    "pct_complete": 0.4205,
+    "delta_ft": 0
+  },
+  {
+    "phase_id": "P10",
+    "contractor": "TBD",
+    "tracker_date": "2026-05-01",
+    "tracker_file": "",
+    "completed_ft": 5049,
+    "planned_ft": 42786,
+    "pct_complete": 0.118,
+    "delta_ft": 371
+  },
+  {
+    "phase_id": "P09",
+    "contractor": "Jacqueline",
+    "tracker_date": "2026-05-01",
+    "tracker_file": "",
+    "completed_ft": 84986,
+    "planned_ft": 93779,
+    "pct_complete": 0.9062,
+    "delta_ft": 0
+  },
+  {
+    "phase_id": "P06",
+    "contractor": "Jacqueline",
+    "tracker_date": "2026-05-01",
+    "tracker_file": "",
+    "completed_ft": 8334,
+    "planned_ft": 141190,
+    "pct_complete": 0.059,
+    "delta_ft": 617
+  },
+  {
+    "phase_id": "P05",
+    "contractor": "Sunrise",
+    "tracker_date": "2026-05-01",
+    "tracker_file": "",
+    "completed_ft": 41152,
+    "planned_ft": 74618,
+    "pct_complete": 0.5515,
+    "delta_ft": 3240
+  },
+  {
+    "phase_id": "P04",
+    "contractor": "Sunrise",
+    "tracker_date": "2026-05-01",
+    "tracker_file": "",
+    "completed_ft": 52567,
+    "planned_ft": 74148,
+    "pct_complete": 0.7089,
+    "delta_ft": 0
+  },
+  {
+    "phase_id": "P03",
+    "contractor": "Sunrise",
+    "tracker_date": "2026-05-01",
+    "tracker_file": "",
+    "completed_ft": 9354,
+    "planned_ft": 46305,
+    "pct_complete": 0.202,
+    "delta_ft": 0
+  },
+  {
+    "phase_id": "P02",
+    "contractor": "Sunrise",
+    "tracker_date": "2026-05-01",
+    "tracker_file": "",
+    "completed_ft": 54883,
+    "planned_ft": 99579,
+    "pct_complete": 0.5512,
+    "delta_ft": 0
+  },
+  {
+    "phase_id": "P01",
+    "contractor": "Sunrise",
+    "tracker_date": "2026-05-01",
+    "tracker_file": "",
+    "completed_ft": 36855,
+    "planned_ft": 87640,
+    "pct_complete": 0.4205,
+    "delta_ft": 0
+  },
+  {
+    "phase_id": "P10",
+    "contractor": "TBD",
+    "tracker_date": "2026-04-30",
+    "tracker_file": "",
+    "completed_ft": 4678,
+    "planned_ft": 42786,
+    "pct_complete": 0.1093,
+    "delta_ft": 1893
+  },
+  {
+    "phase_id": "P09",
+    "contractor": "Jacqueline",
+    "tracker_date": "2026-04-30",
+    "tracker_file": "",
+    "completed_ft": 84986,
+    "planned_ft": 93779,
+    "pct_complete": 0.9062,
+    "delta_ft": 0
+  },
+  {
+    "phase_id": "P06",
+    "contractor": "Jacqueline",
+    "tracker_date": "2026-04-30",
+    "tracker_file": "",
+    "completed_ft": 7717,
+    "planned_ft": 141190,
+    "pct_complete": 0.0547,
+    "delta_ft": 145
+  },
+  {
+    "phase_id": "P04",
+    "contractor": "Sunrise",
+    "tracker_date": "2026-04-30",
+    "tracker_file": "",
+    "completed_ft": 52567,
+    "planned_ft": 74148,
+    "pct_complete": 0.7089,
+    "delta_ft": 0
+  },
+  {
+    "phase_id": "P02",
+    "contractor": "Sunrise",
+    "tracker_date": "2026-04-30",
+    "tracker_file": "",
+    "completed_ft": 54883,
+    "planned_ft": 99579,
+    "pct_complete": 0.5512,
+    "delta_ft": 0
+  },
+  {
+    "phase_id": "P10",
+    "contractor": "TBD",
+    "tracker_date": "2026-04-29",
+    "tracker_file": "",
+    "completed_ft": 2785,
+    "planned_ft": 42786,
+    "pct_complete": 0.0651,
+    "delta_ft": 2785
+  },
+  {
+    "phase_id": "P09",
+    "contractor": "Jacqueline",
+    "tracker_date": "2026-04-29",
+    "tracker_file": "",
+    "completed_ft": 84986,
+    "planned_ft": 93779,
+    "pct_complete": 0.9062,
+    "delta_ft": 981
+  },
+  {
+    "phase_id": "P06",
+    "contractor": "Jacqueline",
+    "tracker_date": "2026-04-29",
+    "tracker_file": "",
+    "completed_ft": 7572,
+    "planned_ft": 141190,
+    "pct_complete": 0.0536,
+    "delta_ft": 3037
+  },
+  {
+    "phase_id": "P04",
+    "contractor": "Sunrise",
+    "tracker_date": "2026-04-29",
+    "tracker_file": "",
+    "completed_ft": 52567,
+    "planned_ft": 74148,
+    "pct_complete": 0.7089,
+    "delta_ft": 0
+  },
+  {
+    "phase_id": "P02",
+    "contractor": "Sunrise",
+    "tracker_date": "2026-04-29",
+    "tracker_file": "",
+    "completed_ft": 54883,
+    "planned_ft": 99579,
+    "pct_complete": 0.5512,
+    "delta_ft": 0
+  },
+  {
+    "phase_id": "P05",
+    "contractor": "Sunrise",
+    "tracker_date": "2026-04-28",
+    "tracker_file": "",
+    "completed_ft": 37912,
+    "planned_ft": 74618,
+    "pct_complete": 0.5081,
+    "delta_ft": 1588
+  },
+  {
+    "phase_id": "P03",
+    "contractor": "Sunrise",
+    "tracker_date": "2026-04-28",
+    "tracker_file": "",
+    "completed_ft": 9354,
+    "planned_ft": 46305,
+    "pct_complete": 0.202,
+    "delta_ft": 364
+  },
+  {
+    "phase_id": "P01",
+    "contractor": "Sunrise",
+    "tracker_date": "2026-04-28",
+    "tracker_file": "",
+    "completed_ft": 36855,
+    "planned_ft": 87640,
+    "pct_complete": 0.4205,
+    "delta_ft": 0
   },
   {
     "phase_id": "P05",
@@ -170,64 +460,74 @@
     "delta_ft": 4929
   },
   {
-    "phase_id": "P06",
-    "contractor": "Jacqueline",
-    "tracker_date": "2026-04-16",
-    "tracker_file": "2026-04-16__Sprocket_Tracker_4_15_2026_2.xlsx",
-    "completed_ft": 550,
-    "planned_ft": 13228,
-    "delta_ft": 550,
-    "pct_complete": 0.0416
+    "phase_id": "P03",
+    "contractor": "Sunrise",
+    "tracker_date": "2026-04-27",
+    "tracker_file": "2026-04-27__pipeline_run_2ab411e",
+    "completed_ft": 8990,
+    "planned_ft": 46305,
+    "pct_complete": 0.1941,
+    "delta_ft": 536
   },
   {
-    "phase_id": "P06",
-    "contractor": "Jacqueline",
-    "tracker_date": "2026-04-17",
-    "tracker_file": "2026-04-17__Sprocket_Tracker_4_16_2026_2.xlsx",
-    "completed_ft": 500,
-    "planned_ft": 14557,
-    "delta_ft": -50,
-    "pct_complete": 0.0343
+    "phase_id": "P01",
+    "contractor": "Sunrise",
+    "tracker_date": "2026-04-27",
+    "tracker_file": "2026-04-27__pipeline_run_2ab411e",
+    "completed_ft": 36855,
+    "planned_ft": 87640,
+    "pct_complete": 0.4205,
+    "delta_ft": -47
   },
   {
-    "phase_id": "P06",
+    "phase_id": "P10",
     "contractor": "Jacqueline",
-    "tracker_date": "2026-04-20",
-    "tracker_file": "2026-04-20__Sprocket_Tracker_4_17_2026_2.xlsx",
-    "completed_ft": 795,
-    "planned_ft": 14557,
-    "delta_ft": 295,
-    "pct_complete": 0.0546
+    "tracker_date": "2026-04-24",
+    "tracker_file": "2026-04-24__pipeline_run_2ab411e",
+    "completed_ft": 0,
+    "planned_ft": 19739,
+    "pct_complete": 0.0,
+    "delta_ft": 0
+  },
+  {
+    "phase_id": "P09",
+    "contractor": "Jacqueline",
+    "tracker_date": "2026-04-24",
+    "tracker_file": "",
+    "completed_ft": 84005,
+    "planned_ft": 93779,
+    "pct_complete": 0.8958,
+    "delta_ft": 4909
   },
   {
     "phase_id": "P06",
     "contractor": "Jacqueline",
     "tracker_date": "2026-04-24",
-    "tracker_file": "2026-04-24__pipeline_run_2ab411e",
+    "tracker_file": "",
     "completed_ft": 4535,
     "planned_ft": 141190,
     "pct_complete": 0.0321,
     "delta_ft": 3740
   },
   {
-    "phase_id": "P09",
-    "contractor": "Jacqueline",
-    "tracker_date": "2026-04-16",
-    "tracker_file": "2026-04-16__Sprocket_Tracker_4_15_2026_2.xlsx",
-    "completed_ft": 77516,
-    "planned_ft": 93554,
-    "delta_ft": 77516,
-    "pct_complete": 0.8286
+    "phase_id": "P04",
+    "contractor": "Sunrise",
+    "tracker_date": "2026-04-24",
+    "tracker_file": "",
+    "completed_ft": 52567,
+    "planned_ft": 74148,
+    "pct_complete": 0.7089,
+    "delta_ft": 0
   },
   {
-    "phase_id": "P09",
-    "contractor": "Jacqueline",
-    "tracker_date": "2026-04-17",
-    "tracker_file": "2026-04-17__Sprocket_Tracker_4_16_2026_2.xlsx",
-    "completed_ft": 79096,
-    "planned_ft": 93554,
-    "delta_ft": 1580,
-    "pct_complete": 0.8455
+    "phase_id": "P02",
+    "contractor": "Sunrise",
+    "tracker_date": "2026-04-24",
+    "tracker_file": "",
+    "completed_ft": 54883,
+    "planned_ft": 99579,
+    "pct_complete": 0.5512,
+    "delta_ft": 0
   },
   {
     "phase_id": "P09",
@@ -240,23 +540,173 @@
     "pct_complete": 0.8455
   },
   {
-    "phase_id": "P09",
+    "phase_id": "P06",
     "contractor": "Jacqueline",
-    "tracker_date": "2026-04-24",
-    "tracker_file": "2026-04-24__pipeline_run_2ab411e",
-    "completed_ft": 84005,
-    "planned_ft": 93779,
-    "pct_complete": 0.8958,
-    "delta_ft": 4909
+    "tracker_date": "2026-04-20",
+    "tracker_file": "2026-04-20__Sprocket_Tracker_4_17_2026_2.xlsx",
+    "completed_ft": 795,
+    "planned_ft": 14557,
+    "delta_ft": 295,
+    "pct_complete": 0.0546
   },
   {
-    "phase_id": "P10",
+    "phase_id": "P05",
+    "contractor": "Sunrise",
+    "tracker_date": "2026-04-20",
+    "tracker_file": "2026-04-20__Sprocket_Tracker.xlsx",
+    "completed_ft": 31395,
+    "planned_ft": 77752,
+    "delta_ft": 3807,
+    "pct_complete": 0.4038
+  },
+  {
+    "phase_id": "P04",
     "contractor": "Jacqueline",
-    "tracker_date": "2026-04-24",
-    "tracker_file": "2026-04-24__pipeline_run_2ab411e",
-    "completed_ft": 0,
-    "planned_ft": 19739,
-    "pct_complete": 0.0,
-    "delta_ft": 0
+    "tracker_date": "2026-04-20",
+    "tracker_file": "2026-04-20__Sprocket_Tracker_4_17_2026_2.xlsx",
+    "completed_ft": 52567,
+    "planned_ft": 64816,
+    "delta_ft": 0,
+    "pct_complete": 0.811
+  },
+  {
+    "phase_id": "P03",
+    "contractor": "Sunrise",
+    "tracker_date": "2026-04-20",
+    "tracker_file": "2026-04-20__Sprocket_Tracker.xlsx",
+    "completed_ft": 8454,
+    "planned_ft": 34485,
+    "delta_ft": 345,
+    "pct_complete": 0.2452
+  },
+  {
+    "phase_id": "P02",
+    "contractor": "Jacqueline",
+    "tracker_date": "2026-04-20",
+    "tracker_file": "2026-04-20__Sprocket_Tracker_4_17_2026_2.xlsx",
+    "completed_ft": 54883,
+    "planned_ft": 59456,
+    "delta_ft": 0,
+    "pct_complete": 0.9231
+  },
+  {
+    "phase_id": "P01",
+    "contractor": "Sunrise",
+    "tracker_date": "2026-04-20",
+    "tracker_file": "2026-04-20__Sprocket_Tracker.xlsx",
+    "completed_ft": 36902,
+    "planned_ft": 79023,
+    "delta_ft": 0,
+    "pct_complete": 0.467
+  },
+  {
+    "phase_id": "P09",
+    "contractor": "Jacqueline",
+    "tracker_date": "2026-04-17",
+    "tracker_file": "2026-04-17__Sprocket_Tracker_4_16_2026_2.xlsx",
+    "completed_ft": 79096,
+    "planned_ft": 93554,
+    "delta_ft": 1580,
+    "pct_complete": 0.8455
+  },
+  {
+    "phase_id": "P06",
+    "contractor": "Jacqueline",
+    "tracker_date": "2026-04-17",
+    "tracker_file": "2026-04-17__Sprocket_Tracker_4_16_2026_2.xlsx",
+    "completed_ft": 500,
+    "planned_ft": 14557,
+    "delta_ft": -50,
+    "pct_complete": 0.0343
+  },
+  {
+    "phase_id": "P04",
+    "contractor": "Jacqueline",
+    "tracker_date": "2026-04-17",
+    "tracker_file": "2026-04-17__Sprocket_Tracker_4_16_2026_2.xlsx",
+    "completed_ft": 52567,
+    "planned_ft": 64816,
+    "delta_ft": 0,
+    "pct_complete": 0.811
+  },
+  {
+    "phase_id": "P02",
+    "contractor": "Jacqueline",
+    "tracker_date": "2026-04-17",
+    "tracker_file": "2026-04-17__Sprocket_Tracker_4_16_2026_2.xlsx",
+    "completed_ft": 54883,
+    "planned_ft": 59456,
+    "delta_ft": 0,
+    "pct_complete": 0.9231
+  },
+  {
+    "phase_id": "P09",
+    "contractor": "Jacqueline",
+    "tracker_date": "2026-04-16",
+    "tracker_file": "2026-04-16__Sprocket_Tracker_4_15_2026_2.xlsx",
+    "completed_ft": 77516,
+    "planned_ft": 93554,
+    "delta_ft": 77516,
+    "pct_complete": 0.8286
+  },
+  {
+    "phase_id": "P06",
+    "contractor": "Jacqueline",
+    "tracker_date": "2026-04-16",
+    "tracker_file": "2026-04-16__Sprocket_Tracker_4_15_2026_2.xlsx",
+    "completed_ft": 550,
+    "planned_ft": 13228,
+    "delta_ft": 550,
+    "pct_complete": 0.0416
+  },
+  {
+    "phase_id": "P05",
+    "contractor": "Sunrise",
+    "tracker_date": "2026-04-16",
+    "tracker_file": "2026-04-16__Sprocket_Tracker.xlsx",
+    "completed_ft": 27588,
+    "planned_ft": 77752,
+    "delta_ft": 27588,
+    "pct_complete": 0.3548
+  },
+  {
+    "phase_id": "P04",
+    "contractor": "Jacqueline",
+    "tracker_date": "2026-04-16",
+    "tracker_file": "2026-04-16__Sprocket_Tracker_4_15_2026_2.xlsx",
+    "completed_ft": 52567,
+    "planned_ft": 64816,
+    "delta_ft": 52567,
+    "pct_complete": 0.811
+  },
+  {
+    "phase_id": "P03",
+    "contractor": "Sunrise",
+    "tracker_date": "2026-04-16",
+    "tracker_file": "2026-04-16__Sprocket_Tracker.xlsx",
+    "completed_ft": 8109,
+    "planned_ft": 34485,
+    "delta_ft": 8109,
+    "pct_complete": 0.2351
+  },
+  {
+    "phase_id": "P02",
+    "contractor": "Jacqueline",
+    "tracker_date": "2026-04-16",
+    "tracker_file": "2026-04-16__Sprocket_Tracker_4_15_2026_2.xlsx",
+    "completed_ft": 54883,
+    "planned_ft": 59456,
+    "delta_ft": 54883,
+    "pct_complete": 0.9231
+  },
+  {
+    "phase_id": "P01",
+    "contractor": "Sunrise",
+    "tracker_date": "2026-04-16",
+    "tracker_file": "2026-04-16__Sprocket_Tracker.xlsx",
+    "completed_ft": 36902,
+    "planned_ft": 79023,
+    "delta_ft": 36902,
+    "pct_complete": 0.467
   }
 ]
