@@ -83,10 +83,10 @@
     "vendor": "NTXCOM, LLC",
     "category": "management",
     "tab_suffix": "NTXCOM",
-    "bills_count": 18,
-    "total_billed": 209423.15,
+    "bills_count": 19,
+    "total_billed": 212216.0,
     "total_paid": 167749.2,
-    "outstanding": 26461.71,
-    "latest_bill_date": "2026-05-01"
+    "outstanding": 29254.56,
+    "latest_bill_date": "2026-05-07"
   }
 ]

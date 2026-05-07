@@ -1,9 +1,10 @@
 {
-  "last_run_at": "2026-05-07T13:00:00.599151+00:00",
+  "last_run_at": "2026-05-07T17:00:03.227398+00:00",
   "status": "WARNING",
   "tabs_written": [
     "phases",
     "phase_subs",
+    "phase_history",
     "weekly_production",
     "spend_summary",
     "planned_overrides",
@@ -19,6 +20,6 @@
     "spend_NTXCOM"
   ],
   "source_sheet_id": "19U9tTGngZJH9PlRtGt0J4fRTdHiIj8RTYukwlMir_Pk",
-  "pipeline_version": "2fb7ac1",
+  "pipeline_version": "e31917e",
   "last_failure_at": "2026-04-28T17:00:04.848330+00:00"
 }
