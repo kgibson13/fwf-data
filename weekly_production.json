@@ -4,251 +4,422 @@
     "sunrise_ft": 358,
     "jacqueline_ft": 0,
     "total_ft": 358,
-    "note": "DA Funding (Sep 1)"
+    "note": "DA Funding (Sep 1)",
+    "breakdown": []
   },
   {
     "week_end": "2025-09-14",
     "sunrise_ft": 335,
     "jacqueline_ft": 0,
     "total_ft": 335,
-    "note": null
+    "note": null,
+    "breakdown": []
   },
   {
     "week_end": "2025-09-21",
     "sunrise_ft": 335,
     "jacqueline_ft": 0,
     "total_ft": 335,
-    "note": null
+    "note": null,
+    "breakdown": []
   },
   {
     "week_end": "2025-09-28",
     "sunrise_ft": 335,
     "jacqueline_ft": 0,
     "total_ft": 335,
-    "note": null
+    "note": null,
+    "breakdown": []
   },
   {
     "week_end": "2025-10-05",
     "sunrise_ft": 404,
     "jacqueline_ft": 0,
     "total_ft": 404,
-    "note": null
+    "note": null,
+    "breakdown": []
   },
   {
     "week_end": "2025-10-12",
     "sunrise_ft": 431,
     "jacqueline_ft": 0,
     "total_ft": 431,
-    "note": null
+    "note": null,
+    "breakdown": []
   },
   {
     "week_end": "2025-10-19",
     "sunrise_ft": 431,
     "jacqueline_ft": 0,
     "total_ft": 431,
-    "note": null
+    "note": null,
+    "breakdown": []
   },
   {
     "week_end": "2025-10-26",
     "sunrise_ft": 431,
     "jacqueline_ft": 0,
     "total_ft": 431,
-    "note": null
+    "note": null,
+    "breakdown": []
   },
   {
     "week_end": "2025-11-02",
     "sunrise_ft": 431,
     "jacqueline_ft": 0,
     "total_ft": 431,
-    "note": null
+    "note": null,
+    "breakdown": []
   },
   {
     "week_end": "2025-11-09",
     "sunrise_ft": 431,
     "jacqueline_ft": 0,
     "total_ft": 431,
-    "note": null
+    "note": null,
+    "breakdown": []
   },
   {
     "week_end": "2025-11-16",
     "sunrise_ft": 2056,
     "jacqueline_ft": 0,
     "total_ft": 2056,
-    "note": "Jacqueline mobilizes as Sunrise sub"
+    "note": "Jacqueline mobilizes as Sunrise sub",
+    "breakdown": []
   },
   {
     "week_end": "2025-11-23",
     "sunrise_ft": 11806,
     "jacqueline_ft": 0,
     "total_ft": 11806,
-    "note": null
+    "note": null,
+    "breakdown": []
   },
   {
     "week_end": "2025-11-30",
     "sunrise_ft": 11806,
     "jacqueline_ft": 0,
     "total_ft": 11806,
-    "note": null
+    "note": null,
+    "breakdown": []
   },
   {
     "week_end": "2025-12-07",
     "sunrise_ft": 8098,
     "jacqueline_ft": 0,
     "total_ft": 8098,
-    "note": null
+    "note": null,
+    "breakdown": []
   },
   {
     "week_end": "2025-12-14",
     "sunrise_ft": 7480,
     "jacqueline_ft": 0,
     "total_ft": 7480,
-    "note": null
+    "note": null,
+    "breakdown": []
   },
   {
     "week_end": "2025-12-21",
     "sunrise_ft": 7480,
     "jacqueline_ft": 0,
     "total_ft": 7480,
-    "note": null
+    "note": null,
+    "breakdown": []
   },
   {
     "week_end": "2025-12-28",
     "sunrise_ft": 7480,
     "jacqueline_ft": 0,
     "total_ft": 7480,
-    "note": null
+    "note": null,
+    "breakdown": []
   },
   {
     "week_end": "2026-01-04",
     "sunrise_ft": 7480,
     "jacqueline_ft": 0,
     "total_ft": 7480,
-    "note": null
+    "note": null,
+    "breakdown": []
   },
   {
     "week_end": "2026-01-11",
     "sunrise_ft": 7480,
     "jacqueline_ft": 0,
     "total_ft": 7480,
-    "note": null
+    "note": null,
+    "breakdown": []
   },
   {
     "week_end": "2026-01-18",
     "sunrise_ft": 7051,
     "jacqueline_ft": 0,
     "total_ft": 7051,
-    "note": null
+    "note": null,
+    "breakdown": []
   },
   {
     "week_end": "2026-01-25",
     "sunrise_ft": 6729,
     "jacqueline_ft": 0,
     "total_ft": 6729,
-    "note": null
+    "note": null,
+    "breakdown": []
   },
   {
     "week_end": "2026-02-01",
     "sunrise_ft": 9757,
     "jacqueline_ft": 0,
     "total_ft": 9757,
-    "note": null
+    "note": null,
+    "breakdown": []
   },
   {
     "week_end": "2026-02-08",
     "sunrise_ft": 9095,
     "jacqueline_ft": 0,
     "total_ft": 9095,
-    "note": null
+    "note": null,
+    "breakdown": []
   },
   {
     "week_end": "2026-02-15",
     "sunrise_ft": 6821,
     "jacqueline_ft": 0,
     "total_ft": 6821,
-    "note": null
+    "note": null,
+    "breakdown": []
   },
   {
     "week_end": "2026-02-22",
     "sunrise_ft": 5579,
     "jacqueline_ft": 0,
     "total_ft": 5579,
-    "note": null
+    "note": null,
+    "breakdown": []
   },
   {
     "week_end": "2026-03-01",
     "sunrise_ft": 8691,
     "jacqueline_ft": 0,
     "total_ft": 8691,
-    "note": null
+    "note": null,
+    "breakdown": []
   },
   {
     "week_end": "2026-03-08",
     "sunrise_ft": 7687,
     "jacqueline_ft": 0,
     "total_ft": 7687,
-    "note": null
+    "note": null,
+    "breakdown": []
   },
   {
     "week_end": "2026-03-15",
     "sunrise_ft": 6440,
     "jacqueline_ft": 0,
     "total_ft": 6440,
-    "note": null
+    "note": null,
+    "breakdown": []
   },
   {
     "week_end": "2026-03-22",
     "sunrise_ft": 13881,
     "jacqueline_ft": 0,
     "total_ft": 13881,
-    "note": null
+    "note": null,
+    "breakdown": []
   },
   {
     "week_end": "2026-03-29",
     "sunrise_ft": 34830,
     "jacqueline_ft": 0,
     "total_ft": 34830,
-    "note": null
+    "note": null,
+    "breakdown": []
   },
   {
     "week_end": "2026-04-05",
     "sunrise_ft": 8490,
     "jacqueline_ft": 2500,
     "total_ft": 10990,
-    "note": "Jacqueline goes direct on P9"
+    "note": "Jacqueline goes direct on P9",
+    "breakdown": []
   },
   {
     "week_end": "2026-04-12",
     "sunrise_ft": 16730,
     "jacqueline_ft": 3500,
     "total_ft": 20230,
-    "note": null
+    "note": null,
+    "breakdown": []
   },
   {
     "week_end": "2026-04-19",
     "sunrise_ft": 19105,
     "jacqueline_ft": 3645,
     "total_ft": 22750,
-    "note": null
+    "note": null,
+    "breakdown": []
   },
   {
     "week_end": "2026-04-26",
     "sunrise_ft": 28973,
     "jacqueline_ft": 5519,
     "total_ft": 34492,
-    "note": "Tracker catch-up (auto-computed from phases table)"
+    "note": "Tracker catch-up (auto-computed from phases table)",
+    "breakdown": [
+      {
+        "tracker_date": "2026-04-24",
+        "phase_id": "P01",
+        "delta_ft": 36855,
+        "contractor": "Sunrise"
+      },
+      {
+        "tracker_date": "2026-04-24",
+        "phase_id": "P02",
+        "delta_ft": 54883,
+        "contractor": "Sunrise"
+      },
+      {
+        "tracker_date": "2026-04-24",
+        "phase_id": "P03",
+        "delta_ft": 9354,
+        "contractor": "Sunrise"
+      },
+      {
+        "tracker_date": "2026-04-24",
+        "phase_id": "P04",
+        "delta_ft": 52567,
+        "contractor": "Sunrise"
+      },
+      {
+        "tracker_date": "2026-04-24",
+        "phase_id": "P05",
+        "delta_ft": 37912,
+        "contractor": "Sunrise"
+      },
+      {
+        "tracker_date": "2026-04-24",
+        "phase_id": "P06",
+        "delta_ft": 4535,
+        "contractor": "Jacqueline"
+      },
+      {
+        "tracker_date": "2026-04-24",
+        "phase_id": "P09",
+        "delta_ft": 84005,
+        "contractor": "Jacqueline"
+      }
+    ]
   },
   {
     "week_end": "2026-05-03",
     "sunrise_ft": 8163,
     "jacqueline_ft": 5023,
     "total_ft": 13186,
-    "note": null
+    "note": null,
+    "breakdown": [
+      {
+        "tracker_date": "2026-04-28",
+        "phase_id": "P06",
+        "delta_ft": 3182,
+        "contractor": "Jacqueline"
+      },
+      {
+        "tracker_date": "2026-04-28",
+        "phase_id": "P09",
+        "delta_ft": 981,
+        "contractor": "Jacqueline"
+      },
+      {
+        "tracker_date": "2026-04-28",
+        "phase_id": "P10",
+        "delta_ft": 4678,
+        "contractor": "Sunrise"
+      },
+      {
+        "tracker_date": "2026-04-30",
+        "phase_id": "P05",
+        "delta_ft": 3240,
+        "contractor": "Sunrise"
+      },
+      {
+        "tracker_date": "2026-04-30",
+        "phase_id": "P06",
+        "delta_ft": 145,
+        "contractor": "Jacqueline"
+      },
+      {
+        "tracker_date": "2026-04-30",
+        "phase_id": "P10",
+        "delta_ft": 1893,
+        "contractor": "Sunrise"
+      },
+      {
+        "tracker_date": "2026-05-01",
+        "phase_id": "P06",
+        "delta_ft": 860,
+        "contractor": "Jacqueline"
+      },
+      {
+        "tracker_date": "2026-05-01",
+        "phase_id": "P10",
+        "delta_ft": 245,
+        "contractor": "Sunrise"
+      }
+    ]
   },
   {
     "week_end": "2026-05-10",
     "sunrise_ft": 4461,
     "jacqueline_ft": 2166,
     "total_ft": 6627,
-    "note": "Partial week (through 2026-05-06)"
+    "note": "Partial week (through 2026-05-06)",
+    "breakdown": [
+      {
+        "tracker_date": "2026-05-04",
+        "phase_id": "P03",
+        "delta_ft": 400,
+        "contractor": "Sunrise"
+      },
+      {
+        "tracker_date": "2026-05-04",
+        "phase_id": "P06",
+        "delta_ft": 66,
+        "contractor": "Jacqueline"
+      },
+      {
+        "tracker_date": "2026-05-04",
+        "phase_id": "P10",
+        "delta_ft": 700,
+        "contractor": "Sunrise"
+      },
+      {
+        "tracker_date": "2026-05-05",
+        "phase_id": "P03",
+        "delta_ft": 223,
+        "contractor": "Sunrise"
+      },
+      {
+        "tracker_date": "2026-05-05",
+        "phase_id": "P05",
+        "delta_ft": 1476,
+        "contractor": "Sunrise"
+      },
+      {
+        "tracker_date": "2026-05-05",
+        "phase_id": "P06",
+        "delta_ft": 2100,
+        "contractor": "Jacqueline"
+      },
+      {
+        "tracker_date": "2026-05-05",
+        "phase_id": "P10",
+        "delta_ft": 1662,
+        "contractor": "Sunrise"
+      }
+    ]
   }
 ]
