@@ -1,5 +1,5 @@
 {
-  "last_run_at": "2026-05-08T22:00:04.110257+00:00",
+  "last_run_at": "2026-05-08T22:46:02.839158+00:00",
   "status": "WARNING",
   "tabs_written": [
     "phases",
@@ -17,11 +17,12 @@
     "spend_Galloway",
     "spend_LIT",
     "spend_Eagle1",
+    "spend_UPRR",
     "spend_OSP",
     "spend_NTXCOM_Construction",
     "spend_NTXCOM"
   ],
   "source_sheet_id": "19U9tTGngZJH9PlRtGt0J4fRTdHiIj8RTYukwlMir_Pk",
-  "pipeline_version": "7f34f94",
+  "pipeline_version": "2cd3dcb",
   "last_failure_at": "2026-04-28T17:00:04.848330+00:00"
 }

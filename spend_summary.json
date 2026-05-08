@@ -60,6 +60,16 @@
     "latest_bill_date": "2026-05-06"
   },
   {
+    "vendor": "Union Pacific Railroad Company",
+    "category": "engineering",
+    "tab_suffix": "UPRR",
+    "bills_count": 16,
+    "total_billed": 32880.0,
+    "total_paid": 32880.0,
+    "outstanding": 0.0,
+    "latest_bill_date": "2026-04-07"
+  },
+  {
     "vendor": "Brandon Henline / OSP And Design Consultants LLC",
     "category": "management",
     "tab_suffix": "OSP",
