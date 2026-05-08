@@ -330,10 +330,10 @@
   },
   {
     "week_end": "2026-05-10",
-    "sunrise_ft": 8282,
-    "jacqueline_ft": 3929,
-    "total_ft": 12211,
-    "note": "Partial week (through 2026-05-07) \u00b7 Weather: 1/4 weekdays w/ adverse conditions (Wed 5/06: rain (0.27\"))",
+    "sunrise_ft": 12243,
+    "jacqueline_ft": 6473,
+    "total_ft": 18716,
+    "note": "Partial week (through 2026-05-08) \u00b7 Weather: 1/4 weekdays w/ adverse conditions (Wed 5/06: rain (0.27\"))",
     "breakdown": [
       {
         "tracker_date": "2026-05-04",
@@ -392,13 +392,13 @@
       {
         "tracker_date": "2026-05-07",
         "phase_id": "P06",
-        "delta_ft": 1763,
+        "delta_ft": 4307,
         "contractor": "Jacqueline"
       },
       {
         "tracker_date": "2026-05-07",
         "phase_id": "P10",
-        "delta_ft": 700,
+        "delta_ft": 4661,
         "contractor": "Sunrise"
       }
     ]
