@@ -17,7 +17,16 @@
     "balance": 0.0,
     "memo": null,
     "date_paid": "2026-04-07",
-    "documents": []
+    "documents": [
+      {
+        "filename": "BillFacePage (90).pdf",
+        "relative_path": "FWF/UPRR/invoices/BillFacePage (90).pdf"
+      },
+      {
+        "filename": "BillFacePage (70).pdf",
+        "relative_path": "FWF/UPRR/invoices/BillFacePage (70).pdf"
+      }
+    ]
   },
   {
     "bill_id": "3051",
@@ -37,7 +46,12 @@
     "balance": 0.0,
     "memo": null,
     "date_paid": "2026-04-07",
-    "documents": []
+    "documents": [
+      {
+        "filename": "BillFacePage (66).pdf",
+        "relative_path": "FWF/_unmatched/invoices/BillFacePage (66).pdf"
+      }
+    ]
   },
   {
     "bill_id": "3043",
@@ -57,7 +71,16 @@
     "balance": 0.0,
     "memo": null,
     "date_paid": "2026-04-07",
-    "documents": []
+    "documents": [
+      {
+        "filename": "BillFacePage (75).pdf",
+        "relative_path": "FWF/UPRR/invoices/BillFacePage (75).pdf"
+      },
+      {
+        "filename": "BillFacePage (65).pdf",
+        "relative_path": "FWF/_unmatched/invoices/BillFacePage (65).pdf"
+      }
+    ]
   },
   {
     "bill_id": "3052",
@@ -67,7 +90,12 @@
     "balance": 0.0,
     "memo": null,
     "date_paid": "2026-04-07",
-    "documents": []
+    "documents": [
+      {
+        "filename": "BillFacePage (64).pdf",
+        "relative_path": "FWF/_unmatched/invoices/BillFacePage (64).pdf"
+      }
+    ]
   },
   {
     "bill_id": "3055",
@@ -77,7 +105,16 @@
     "balance": 0.0,
     "memo": null,
     "date_paid": "2026-04-07",
-    "documents": []
+    "documents": [
+      {
+        "filename": "BillFacePage (61).pdf",
+        "relative_path": "FWF/_unmatched/invoices/BillFacePage (61).pdf"
+      },
+      {
+        "filename": "BillFacePage (62).pdf",
+        "relative_path": "FWF/_unmatched/invoices/BillFacePage (62).pdf"
+      }
+    ]
   },
   {
     "bill_id": "3054",
@@ -87,7 +124,12 @@
     "balance": 0.0,
     "memo": null,
     "date_paid": "2026-04-07",
-    "documents": []
+    "documents": [
+      {
+        "filename": "BillFacePage (63).pdf",
+        "relative_path": "FWF/_unmatched/invoices/BillFacePage (63).pdf"
+      }
+    ]
   },
   {
     "bill_id": "3053",
@@ -107,7 +149,12 @@
     "balance": 0.0,
     "memo": null,
     "date_paid": "2026-04-07",
-    "documents": []
+    "documents": [
+      {
+        "filename": "BillFacePage (60).pdf",
+        "relative_path": "FWF/_unmatched/invoices/BillFacePage (60).pdf"
+      }
+    ]
   },
   {
     "bill_id": "3041",
@@ -117,7 +164,12 @@
     "balance": 0.0,
     "memo": "Invoice Number: 346292136",
     "date_paid": "2026-04-07",
-    "documents": []
+    "documents": [
+      {
+        "filename": "BillFacePage (77).pdf",
+        "relative_path": "FWF/UPRR/invoices/BillFacePage (77).pdf"
+      }
+    ]
   },
   {
     "bill_id": "3153",
@@ -127,7 +179,12 @@
     "balance": 0.0,
     "memo": null,
     "date_paid": "2026-04-07",
-    "documents": []
+    "documents": [
+      {
+        "filename": "BillFacePage (73).pdf",
+        "relative_path": "FWF/UPRR/invoices/BillFacePage (73).pdf"
+      }
+    ]
   },
   {
     "bill_id": "3046",
@@ -137,7 +194,20 @@
     "balance": 0.0,
     "memo": null,
     "date_paid": "2026-04-07",
-    "documents": []
+    "documents": [
+      {
+        "filename": "BillFacePage (72).pdf",
+        "relative_path": "FWF/UPRR/invoices/BillFacePage (72).pdf"
+      },
+      {
+        "filename": "BillFacePage (74).pdf",
+        "relative_path": "FWF/UPRR/invoices/BillFacePage (74).pdf"
+      },
+      {
+        "filename": "BillFacePage (71).pdf",
+        "relative_path": "FWF/UPRR/invoices/BillFacePage (71).pdf"
+      }
+    ]
   },
   {
     "bill_id": "3045",
@@ -147,7 +217,12 @@
     "balance": 0.0,
     "memo": null,
     "date_paid": "2026-04-07",
-    "documents": []
+    "documents": [
+      {
+        "filename": "BillFacePage (91).pdf",
+        "relative_path": "FWF/UPRR/invoices/BillFacePage (91).pdf"
+      }
+    ]
   },
   {
     "bill_id": "3044",
