@@ -23,7 +23,7 @@
     "permitted_ft": null,
     "handholes_planned": 64,
     "handholes_completed": 64,
-    "last_tracker_date": "2026-05-07"
+    "last_tracker_date": "2026-05-08"
   },
   {
     "phase_id": "P03",
@@ -49,7 +49,7 @@
     "permitted_ft": null,
     "handholes_planned": 58,
     "handholes_completed": 47,
-    "last_tracker_date": "2026-05-07"
+    "last_tracker_date": "2026-05-08"
   },
   {
     "phase_id": "P05",
@@ -70,12 +70,12 @@
     "contractor_prime": "Jacqueline",
     "contractor_sub": "",
     "planned_ft": 141190,
-    "completed_ft": 12506,
-    "pct_complete": 0.0886,
+    "completed_ft": 15050,
+    "pct_complete": 0.1066,
     "permitted_ft": null,
     "handholes_planned": 0,
     "handholes_completed": 0,
-    "last_tracker_date": "2026-05-07"
+    "last_tracker_date": "2026-05-08"
   },
   {
     "phase_id": "P07",
@@ -88,7 +88,7 @@
     "permitted_ft": null,
     "handholes_planned": 0,
     "handholes_completed": 0,
-    "last_tracker_date": "2026-05-07"
+    "last_tracker_date": "2026-05-08"
   },
   {
     "phase_id": "P09",
@@ -101,7 +101,7 @@
     "permitted_ft": null,
     "handholes_planned": 33,
     "handholes_completed": 24,
-    "last_tracker_date": "2026-05-07"
+    "last_tracker_date": "2026-05-08"
   },
   {
     "phase_id": "P10",
@@ -109,11 +109,11 @@
     "contractor_prime": "TBD",
     "contractor_sub": "",
     "planned_ft": 43063,
-    "completed_ft": 7985,
-    "pct_complete": 0.1854,
+    "completed_ft": 11946,
+    "pct_complete": 0.2774,
     "permitted_ft": null,
     "handholes_planned": 0,
     "handholes_completed": 0,
-    "last_tracker_date": "2026-05-07"
+    "last_tracker_date": "2026-05-08"
   }
 ]
